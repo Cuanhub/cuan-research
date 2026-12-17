@@ -1,0 +1,135 @@
+{
+ "prereg_sha256": "6ecfd6bc8c2b97ad707822cbc3b1d1e8993775a9f67c27c54af7bb96b6ce04b9",
+ "coins": 30,
+ "calibration": {
+  "datasets": 20,
+  "fired": 1,
+  "mean": -0.08043304540735259,
+  "se": 0.1674108797268851,
+  "centred": true,
+  "passed": true
+ },
+ "SR1": {
+  "n": 85,
+  "estimate": 0.3929825888004138,
+  "se": 0.20663934879239454,
+  "ci_lo": -0.011028544561907992,
+  "ci_hi": 0.8047569786569251,
+  "p": 0.05719991691646953,
+  "clusters": 56,
+  "halves": [
+   0.5538294272750446,
+   0.23587637447635593
+  ],
+  "p_iid": 0.048756113337471,
+  "absolute_mean_net_r": 0.34149908976593873,
+  "control_mean_r": -0.05148349903447517,
+  "se_coin": 0.2160814637942811,
+  "se_coin_week": 0.19243373945554387,
+  "se_2way": 0.2288236774985927,
+  "p_2way": 0.08590546928458893,
+  "with_funding_mean_net_r": 0.31032100685299,
+  "neighbours": {
+   "K3": 0.4591168560183854,
+   "K12": 0.2001449255639447
+  },
+  "best_coin": "BCH",
+  "without_best_coin": 0.2737164139942695,
+  "checks": {
+   "p_week_and_two_way_below_0.05_positive": false,
+   "positive_both_halves": true,
+   "absolute_net_positive": true,
+   "with_funding_positive": true,
+   "neighbours_positive": true,
+   "positive_without_best_coin": true
+  },
+  "verdict": "not established",
+  "adds_edge": false
+ },
+ "all": {
+  "n": 85,
+  "mean_net_r": 0.34149908976593873,
+  "mean_excess_r": 0.3929825888004139,
+  "win_rate": 0.38823529411764707,
+  "random_walk_win": 0.28008338669483734,
+  "median_stop_pct": 3.3033429657015523
+ },
+ "regime": {
+  "strong_up": {
+   "n": 9,
+   "mean_net_r": -0.331820336634389,
+   "mean_excess_r": -0.004641524527698405,
+   "win_rate": 0.2222222222222222,
+   "random_walk_win": 0.2965548268162499,
+   "median_stop_pct": 3.4147163347086664
+  },
+  "other_up": {
+   "n": 7,
+   "mean_net_r": -0.18906494832629245,
+   "mean_excess_r": 0.029449672177063846,
+   "win_rate": 0.2857142857142857,
+   "random_walk_win": 0.3084278192286525,
+   "median_stop_pct": 3.0895453062011313
+  },
+  "down": {
+   "n": 68,
+   "mean_net_r": 0.5057527155393108,
+   "mean_excess_r": 0.5355900670201976,
+   "win_rate": 0.4264705882352941,
+   "random_walk_win": 0.2757537108939139,
+   "median_stop_pct": 3.3081682788667353
+  }
+ },
+ "by_year": {
+  "2020": {
+   "n": 10,
+   "mean_net_r": 0.5476199063303167,
+   "mean_excess_r": 0.42888914703421205,
+   "win_rate": 0.5,
+   "random_walk_win": 0.295543209474044,
+   "median_stop_pct": 3.3358678004134754
+  },
+  "2021": {
+   "n": 2,
+   "mean_net_r": 0.5135191089465886,
+   "mean_excess_r": -0.08189055826424779,
+   "win_rate": 0.5,
+   "random_walk_win": 0.32036920403542235,
+   "median_stop_pct": 3.7713278111278274
+  },
+  "2022": {
+   "n": 5,
+   "mean_net_r": 0.26052671636982827,
+   "mean_excess_r": 1.0246776078047257,
+   "win_rate": 0.4,
+   "random_walk_win": 0.28117143401305433,
+   "median_stop_pct": 4.178888760115708
+  },
+  "2023": {
+   "n": 30,
+   "mean_net_r": 0.4209754008878177,
+   "mean_excess_r": 0.4046384068188237,
+   "win_rate": 0.36666666666666664,
+   "random_walk_win": 0.26217377565691086,
+   "median_stop_pct": 2.7928305961453384
+  },
+  "2024": {
+   "n": 18,
+   "mean_net_r": 0.13329970196485078,
+   "mean_excess_r": 0.22321324746997728,
+   "win_rate": 0.3333333333333333,
+   "random_walk_win": 0.28402473805197703,
+   "median_stop_pct": 3.2269253496364367
+  },
+  "2025": {
+   "n": 20,
+   "mean_net_r": 0.3096447552528728,
+   "mean_excess_r": 0.3999015498086812,
+   "win_rate": 0.4,
+   "random_walk_win": 0.2913700820770855,
+   "median_stop_pct": 4.14843899263104
+  }
+ },
+ "trades_per_week": 0.28339518545714343,
+ "during_band_position": 47
+}

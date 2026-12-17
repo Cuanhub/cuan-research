@@ -1,0 +1,843 @@
+{
+ "prereg_sha256": "96f2f51a004af60d34d8952d2c06a8d9fdacaf0c56b0dfdeddd2995e6f7473e7",
+ "data": {
+  "used": {
+   "1000BONK": {
+    "symbol": "1000BONKUSDT",
+    "bars": 17746,
+    "segments": 1,
+    "first": "2023-11-22"
+   },
+   "1000FLOKI": {
+    "symbol": "1000FLOKIUSDT",
+    "bars": 22544,
+    "segments": 1,
+    "first": "2023-05-06"
+   },
+   "1000LUNC": {
+    "symbol": "1000LUNCUSDT",
+    "bars": 28283,
+    "segments": 1,
+    "first": "2022-09-09"
+   },
+   "1000PEPE": {
+    "symbol": "1000PEPEUSDT",
+    "bars": 22568,
+    "segments": 1,
+    "first": "2023-05-05"
+   },
+   "1000RATS": {
+    "symbol": "1000RATSUSDT",
+    "bars": 17194,
+    "segments": 1,
+    "first": "2023-12-15"
+   },
+   "1000SATS": {
+    "symbol": "1000SATSUSDT",
+    "bars": 17266,
+    "segments": 1,
+    "first": "2023-12-12"
+   },
+   "1000SHIB": {
+    "symbol": "1000SHIBUSDT",
+    "bars": 39967,
+    "segments": 1,
+    "first": "2021-05-10"
+   },
+   "1INCH": {
+    "symbol": "1INCHUSDT",
+    "bars": 43238,
+    "segments": 1,
+    "first": "2020-12-25"
+   },
+   "AGIX": {
+    "symbol": "AGIXUSDT",
+    "bars": 24442,
+    "segments": 1,
+    "first": "2023-02-16"
+   },
+   "ALGO": {
+    "symbol": "ALGOUSDT",
+    "bars": 47847,
+    "segments": 1,
+    "first": "2020-06-16"
+   },
+   "ALICE": {
+    "symbol": "ALICEUSDT",
+    "bars": 41301,
+    "segments": 1,
+    "first": "2021-03-16"
+   },
+   "ALPHA": {
+    "symbol": "ALPHAUSDT",
+    "bars": 44009,
+    "segments": 1,
+    "first": "2020-11-23"
+   },
+   "APE": {
+    "symbol": "APEUSDT",
+    "bars": 32505,
+    "segments": 1,
+    "first": "2022-03-17"
+   },
+   "APT": {
+    "symbol": "APTUSDT",
+    "bars": 27334,
+    "segments": 1,
+    "first": "2022-10-19"
+   },
+   "ATOM": {
+    "symbol": "ATOMUSDT",
+    "bars": 50964,
+    "segments": 1,
+    "first": "2020-02-07"
+   },
+   "AXS": {
+    "symbol": "AXSUSDT",
+    "bars": 44081,
+    "segments": 1,
+    "first": "2020-11-20"
+   },
+   "BAKE": {
+    "symbol": "BAKEUSDT",
+    "bars": 39761,
+    "segments": 1,
+    "first": "2021-05-19"
+   },
+   "BAND": {
+    "symbol": "BANDUSDT",
+    "bars": 46817,
+    "segments": 1,
+    "first": "2020-07-29"
+   },
+   "BAT": {
+    "symbol": "BATUSDT",
+    "bars": 50824,
+    "segments": 1,
+    "first": "2020-02-13"
+   },
+   "BEL": {
+    "symbol": "BELUSDT",
+    "bars": 44129,
+    "segments": 1,
+    "first": "2020-11-18"
+   },
+   "BIGTIME": {
+    "symbol": "BIGTIMEUSDT",
+    "bars": 18730,
+    "segments": 1,
+    "first": "2023-10-12"
+   },
+   "BLUR": {
+    "symbol": "BLURUSDT",
+    "bars": 22740,
+    "segments": 1,
+    "first": "2023-04-28"
+   },
+   "BLZ": {
+    "symbol": "BLZUSDT",
+    "bars": 45617,
+    "segments": 1,
+    "first": "2020-09-17"
+   },
+   "BNX": {
+    "symbol": "BNXUSDT",
+    "bars": 31519,
+    "segments": 2,
+    "first": "2022-04-01"
+   },
+   "BOME": {
+    "symbol": "BOMEUSDT",
+    "bars": 14988,
+    "segments": 1,
+    "first": "2024-03-16"
+   },
+   "BZRX": {
+    "symbol": "BZRXUSDT",
+    "bars": 11280,
+    "segments": 1,
+    "first": "2020-09-05"
+   },
+   "CELR": {
+    "symbol": "CELRUSDT",
+    "bars": 40985,
+    "segments": 1,
+    "first": "2021-03-29"
+   },
+   "CFX": {
+    "symbol": "CFXUSDT",
+    "bars": 24346,
+    "segments": 1,
+    "first": "2023-02-20"
+   },
+   "CHR": {
+    "symbol": "CHRUSDT",
+    "bars": 41393,
+    "segments": 1,
+    "first": "2021-03-12"
+   },
+   "CHZ": {
+    "symbol": "CHZUSDT",
+    "bars": 42593,
+    "segments": 1,
+    "first": "2021-01-21"
+   },
+   "COMP": {
+    "symbol": "COMPUSDT",
+    "bars": 47511,
+    "segments": 1,
+    "first": "2020-06-30"
+   },
+   "DASH": {
+    "symbol": "DASHUSDT",
+    "bars": 51040,
+    "segments": 1,
+    "first": "2020-02-04"
+   },
+   "DYDX": {
+    "symbol": "DYDXUSDT",
+    "bars": 37029,
+    "segments": 1,
+    "first": "2021-09-10"
+   },
+   "EGLD": {
+    "symbol": "EGLDUSDT",
+    "bars": 45689,
+    "segments": 1,
+    "first": "2020-09-14"
+   },
+   "EIGEN": {
+    "symbol": "EIGENUSDT",
+    "bars": 10218,
+    "segments": 1,
+    "first": "2024-10-01"
+   },
+   "ENJ": {
+    "symbol": "ENJUSDT",
+    "bars": 45329,
+    "segments": 1,
+    "first": "2020-09-29"
+   },
+   "ENS": {
+    "symbol": "ENSUSDT",
+    "bars": 35085,
+    "segments": 1,
+    "first": "2021-11-30"
+   },
+   "EOS": {
+    "symbol": "EOSUSDT",
+    "bars": 47042,
+    "segments": 1,
+    "first": "2020-01-08"
+   },
+   "ETC": {
+    "symbol": "ETCUSDT",
+    "bars": 51496,
+    "segments": 1,
+    "first": "2020-01-16"
+   },
+   "ETHFI": {
+    "symbol": "ETHFIUSDT",
+    "bars": 14937,
+    "segments": 1,
+    "first": "2024-03-18"
+   },
+   "FET": {
+    "symbol": "FETUSDT",
+    "bars": 25174,
+    "segments": 1,
+    "first": "2023-01-17"
+   },
+   "FIL": {
+    "symbol": "FILUSDT",
+    "bars": 44802,
+    "segments": 2,
+    "first": "2020-10-16"
+   },
+   "FLM": {
+    "symbol": "FLMUSDT",
+    "bars": 45209,
+    "segments": 2,
+    "first": "2020-09-29"
+   },
+   "FTM": {
+    "symbol": "FTMUSDT",
+    "bars": 45329,
+    "segments": 2,
+    "first": "2020-09-24"
+   },
+   "GALA": {
+    "symbol": "GALAUSDT",
+    "bars": 36837,
+    "segments": 1,
+    "first": "2021-09-18"
+   },
+   "GMT": {
+    "symbol": "GMTUSDT",
+    "bars": 32516,
+    "segments": 1,
+    "first": "2022-03-15"
+   },
+   "GRT": {
+    "symbol": "GRTUSDT",
+    "bars": 43265,
+    "segments": 2,
+    "first": "2020-12-19"
+   },
+   "HBAR": {
+    "symbol": "HBARUSDT",
+    "bars": 41153,
+    "segments": 2,
+    "first": "2021-03-17"
+   },
+   "ICP": {
+    "symbol": "ICPUSDT",
+    "bars": 39331,
+    "segments": 2,
+    "first": "2021-05-11"
+   },
+   "IMX": {
+    "symbol": "IMXUSDT",
+    "bars": 33213,
+    "segments": 1,
+    "first": "2022-02-11"
+   },
+   "IO": {
+    "symbol": "IOUSDT",
+    "bars": 12898,
+    "segments": 1,
+    "first": "2024-06-11"
+   },
+   "IOST": {
+    "symbol": "IOSTUSDT",
+    "bars": 50632,
+    "segments": 1,
+    "first": "2020-02-21"
+   },
+   "IOTA": {
+    "symbol": "IOTAUSDT",
+    "bars": 50728,
+    "segments": 2,
+    "first": "2020-02-12"
+   },
+   "JASMY": {
+    "symbol": "JASMYUSDT",
+    "bars": 31701,
+    "segments": 1,
+    "first": "2022-04-20"
+   },
+   "JTO": {
+    "symbol": "JTOUSDT",
+    "bars": 17366,
+    "segments": 1,
+    "first": "2023-12-08"
+   },
+   "JUP": {
+    "symbol": "JUPUSDT",
+    "bars": 16062,
+    "segments": 1,
+    "first": "2024-01-31"
+   },
+   "KAVA": {
+    "symbol": "KAVAUSDT",
+    "bars": 46841,
+    "segments": 1,
+    "first": "2020-07-28"
+   },
+   "KNC": {
+    "symbol": "KNCUSDT",
+    "bars": 47584,
+    "segments": 2,
+    "first": "2020-06-22"
+   },
+   "KSM": {
+    "symbol": "KSMUSDT",
+    "bars": 44849,
+    "segments": 2,
+    "first": "2020-10-14"
+   },
+   "LDO": {
+    "symbol": "LDOUSDT",
+    "bars": 27972,
+    "segments": 1,
+    "first": "2022-09-22"
+   },
+   "LINA": {
+    "symbol": "LINAUSDT",
+    "bars": 41105,
+    "segments": 2,
+    "first": "2021-03-19"
+   },
+   "LRC": {
+    "symbol": "LRCUSDT",
+    "bars": 44729,
+    "segments": 2,
+    "first": "2020-10-19"
+   },
+   "LTC": {
+    "symbol": "LTCUSDT",
+    "bars": 51544,
+    "segments": 2,
+    "first": "2020-01-09"
+   },
+   "LUNA": {
+    "symbol": "LUNAUSDT",
+    "bars": 11160,
+    "segments": 1,
+    "first": "2021-01-28"
+   },
+   "MANA": {
+    "symbol": "MANAUSDT",
+    "bars": 41201,
+    "segments": 2,
+    "first": "2021-03-15"
+   },
+   "MASK": {
+    "symbol": "MASKUSDT",
+    "bars": 37245,
+    "segments": 2,
+    "first": "2021-08-27"
+   },
+   "MATIC": {
+    "symbol": "MATICUSDT",
+    "bars": 34083,
+    "segments": 1,
+    "first": "2020-10-22"
+   },
+   "MEW": {
+    "symbol": "MEWUSDT",
+    "bars": 12754,
+    "segments": 1,
+    "first": "2024-06-17"
+   },
+   "MKR": {
+    "symbol": "MKRUSDT",
+    "bars": 46337,
+    "segments": 2,
+    "first": "2020-08-13"
+   },
+   "MOODENG": {
+    "symbol": "MOODENGUSDT",
+    "bars": 9638,
+    "segments": 1,
+    "first": "2024-10-25"
+   },
+   "MTL": {
+    "symbol": "MTLUSDT",
+    "bars": 40937,
+    "segments": 1,
+    "first": "2021-03-31"
+   },
+   "NEIRO": {
+    "symbol": "NEIROUSDT",
+    "bars": 10573,
+    "segments": 1,
+    "first": "2024-09-16"
+   },
+   "NEO": {
+    "symbol": "NEOUSDT",
+    "bars": 50728,
+    "segments": 1,
+    "first": "2020-02-17"
+   },
+   "NOT": {
+    "symbol": "NOTUSDT",
+    "bars": 13522,
+    "segments": 1,
+    "first": "2024-05-16"
+   },
+   "OCEAN": {
+    "symbol": "OCEANUSDT",
+    "bars": 44369,
+    "segments": 2,
+    "first": "2020-11-03"
+   },
+   "OGN": {
+    "symbol": "OGNUSDT",
+    "bars": 40793,
+    "segments": 2,
+    "first": "2021-04-01"
+   },
+   "OM": {
+    "symbol": "OMUSDT",
+    "bars": 15754,
+    "segments": 1,
+    "first": "2024-02-13"
+   },
+   "OMG": {
+    "symbol": "OMGUSDT",
+    "bars": 47343,
+    "segments": 2,
+    "first": "2020-07-02"
+   },
+   "ONE": {
+    "symbol": "ONEUSDT",
+    "bars": 41129,
+    "segments": 2,
+    "first": "2021-03-18"
+   },
+   "ONT": {
+    "symbol": "ONTUSDT",
+    "bars": 50872,
+    "segments": 1,
+    "first": "2020-02-11"
+   },
+   "OP": {
+    "symbol": "OPUSDT",
+    "bars": 30682,
+    "segments": 1,
+    "first": "2022-06-01"
+   },
+   "ORDI": {
+    "symbol": "ORDIUSDT",
+    "bars": 18108,
+    "segments": 1,
+    "first": "2023-11-07"
+   },
+   "PENDLE": {
+    "symbol": "PENDLEUSDT",
+    "bars": 20566,
+    "segments": 1,
+    "first": "2023-07-28"
+   },
+   "PEOPLE": {
+    "symbol": "PEOPLEUSDT",
+    "bars": 34388,
+    "segments": 1,
+    "first": "2021-12-24"
+   },
+   "PNUT": {
+    "symbol": "PNUTUSDT",
+    "bars": 9228,
+    "segments": 1,
+    "first": "2024-11-11"
+   },
+   "POPCAT": {
+    "symbol": "POPCATUSDT",
+    "bars": 11171,
+    "segments": 1,
+    "first": "2024-08-22"
+   },
+   "QTUM": {
+    "symbol": "QTUMUSDT",
+    "bars": 50656,
+    "segments": 1,
+    "first": "2020-02-20"
+   },
+   "REEF": {
+    "symbol": "REEFUSDT",
+    "bars": 41825,
+    "segments": 1,
+    "first": "2021-02-22"
+   },
+   "REN": {
+    "symbol": "RENUSDT",
+    "bars": 44993,
+    "segments": 1,
+    "first": "2020-10-13"
+   },
+   "RLC": {
+    "symbol": "RLCUSDT",
+    "bars": 46649,
+    "segments": 2,
+    "first": "2020-07-31"
+   },
+   "RNDR": {
+    "symbol": "RNDRUSDT",
+    "bars": 13037,
+    "segments": 1,
+    "first": "2023-02-03"
+   },
+   "RSR": {
+    "symbol": "RSRUSDT",
+    "bars": 44729,
+    "segments": 2,
+    "first": "2020-10-19"
+   },
+   "RUNE": {
+    "symbol": "RUNEUSDT",
+    "bars": 45929,
+    "segments": 1,
+    "first": "2020-09-04"
+   },
+   "SAGA": {
+    "symbol": "SAGAUSDT",
+    "bars": 14414,
+    "segments": 1,
+    "first": "2024-04-09"
+   },
+   "SAND": {
+    "symbol": "SANDUSDT",
+    "bars": 42377,
+    "segments": 2,
+    "first": "2021-01-25"
+   },
+   "SEI": {
+    "symbol": "SEIUSDT",
+    "bars": 20086,
+    "segments": 1,
+    "first": "2023-08-17"
+   },
+   "SNX": {
+    "symbol": "SNXUSDT",
+    "bars": 46433,
+    "segments": 1,
+    "first": "2020-08-14"
+   },
+   "SRM": {
+    "symbol": "SRMUSDT",
+    "bars": 32670,
+    "segments": 1,
+    "first": "2020-09-05"
+   },
+   "STMX": {
+    "symbol": "STMXUSDT",
+    "bars": 41153,
+    "segments": 1,
+    "first": "2021-03-22"
+   },
+   "STORJ": {
+    "symbol": "STORJUSDT",
+    "bars": 45521,
+    "segments": 2,
+    "first": "2020-09-16"
+   },
+   "STX": {
+    "symbol": "STXUSDT",
+    "bars": 24322,
+    "segments": 1,
+    "first": "2023-02-21"
+   },
+   "SUSHI": {
+    "symbol": "SUSHIUSDT",
+    "bars": 45809,
+    "segments": 2,
+    "first": "2020-09-04"
+   },
+   "SXP": {
+    "symbol": "SXPUSDT",
+    "bars": 47007,
+    "segments": 1,
+    "first": "2020-07-21"
+   },
+   "THETA": {
+    "symbol": "THETAUSDT",
+    "bars": 48328,
+    "segments": 1,
+    "first": "2020-05-27"
+   },
+   "TLM": {
+    "symbol": "TLMUSDT",
+    "bars": 37665,
+    "segments": 2,
+    "first": "2021-07-16"
+   },
+   "TOMO": {
+    "symbol": "TOMOUSDT",
+    "bars": 31777,
+    "segments": 1,
+    "first": "2020-10-12"
+   },
+   "TON": {
+    "symbol": "TONUSDT",
+    "bars": 15348,
+    "segments": 1,
+    "first": "2024-03-01"
+   },
+   "TRB": {
+    "symbol": "TRBUSDT",
+    "bars": 45833,
+    "segments": 2,
+    "first": "2020-09-03"
+   },
+   "TURBO": {
+    "symbol": "TURBOUSDT",
+    "bars": 13185,
+    "segments": 1,
+    "first": "2024-05-30"
+   },
+   "UNFI": {
+    "symbol": "UNFIUSDT",
+    "bars": 41777,
+    "segments": 2,
+    "first": "2021-02-19"
+   },
+   "VET": {
+    "symbol": "VETUSDT",
+    "bars": 50680,
+    "segments": 2,
+    "first": "2020-02-14"
+   },
+   "WAVES": {
+    "symbol": "WAVESUSDT",
+    "bars": 46361,
+    "segments": 2,
+    "first": "2020-08-12"
+   },
+   "WIF": {
+    "symbol": "WIFUSDT",
+    "bars": 16378,
+    "segments": 1,
+    "first": "2024-01-18"
+   },
+   "XLM": {
+    "symbol": "XLMUSDT",
+    "bars": 51280,
+    "segments": 2,
+    "first": "2020-01-20"
+   },
+   "XTZ": {
+    "symbol": "XTZUSDT",
+    "bars": 50992,
+    "segments": 1,
+    "first": "2020-02-06"
+   },
+   "YFI": {
+    "symbol": "YFIUSDT",
+    "bars": 45905,
+    "segments": 2,
+    "first": "2020-08-31"
+   },
+   "YFII": {
+    "symbol": "YFIIUSDT",
+    "bars": 13947,
+    "segments": 1,
+    "first": "2020-09-03"
+   },
+   "ZIL": {
+    "symbol": "ZILUSDT",
+    "bars": 47679,
+    "segments": 2,
+    "first": "2020-06-18"
+   },
+   "ZRX": {
+    "symbol": "ZRXUSDT",
+    "bars": 47655,
+    "segments": 1,
+    "first": "2020-06-24"
+   }
+  },
+  "too_short": [],
+  "missing": []
+ },
+ "SR_R": {
+  "n": 321,
+  "estimate": 0.1082685260016878,
+  "se": 0.11523084683504595,
+  "ci_lo": -0.10904970741123364,
+  "ci_hi": 0.3412168400120272,
+  "p": 0.3474333644749578,
+  "clusters": 131,
+  "halves": [
+   0.12799411727617055,
+   0.08866545392766767
+  ],
+  "p_iid": 0.2334046797526972,
+  "absolute_mean_net_r": -0.12919928247774046,
+  "control_mean_r": -0.23746780847942828,
+  "se_coin": 0.08903361230896054,
+  "se_coin_week": 0.0917923735465627,
+  "se_2way": 0.11523084683504595,
+  "p_2way": 0.3474333644749578,
+  "p_one_sided_week": 0.1737166822374789,
+  "p_one_sided_two_way": 0.1737166822374789,
+  "with_funding_mean_net_r": -0.14898178448061983,
+  "checks": {
+   "one_sided_p_week_and_two_way_below_0.05": false,
+   "positive_both_halves": true,
+   "absolute_net_positive": false,
+   "with_funding_positive": false
+  },
+  "verdict": "not replicated"
+ },
+ "all": {
+  "n": 321,
+  "mean_net_r": -0.12919928247774046,
+  "mean_excess_r": 0.1082685260016878,
+  "win_rate": 0.2523364485981308,
+  "random_walk_win": 0.2772741768939538,
+  "median_stop_pct": 4.101553777816911
+ },
+ "regime": {
+  "strong_up": {
+   "n": 35,
+   "mean_net_r": -0.016956699839442622,
+   "mean_excess_r": 0.025910028055230776,
+   "win_rate": 0.2857142857142857,
+   "random_walk_win": 0.28780412113020826,
+   "median_stop_pct": 4.009925475287918
+  },
+  "other_up": {
+   "n": 29,
+   "mean_net_r": -0.0838358043047438,
+   "mean_excess_r": 0.1006927942638829,
+   "win_rate": 0.27586206896551724,
+   "random_walk_win": 0.2843945892528389,
+   "median_stop_pct": 3.496719645842882
+  },
+  "down": {
+   "n": 248,
+   "mean_net_r": -0.16525079478034171,
+   "mean_excess_r": 0.15009684327890738,
+   "win_rate": 0.24193548387096775,
+   "random_walk_win": 0.2757815690119353,
+   "median_stop_pct": 4.095530810035134
+  }
+ },
+ "by_year": {
+  "2020": {
+   "n": 10,
+   "mean_net_r": 0.4180152730208637,
+   "mean_excess_r": -0.5386629121973602,
+   "win_rate": 0.4,
+   "random_walk_win": 0.2687360769812964,
+   "median_stop_pct": 5.1755114949265515
+  },
+  "2021": {
+   "n": 19,
+   "mean_net_r": -0.21851675468056667,
+   "mean_excess_r": -0.054853720799193685,
+   "win_rate": 0.2631578947368421,
+   "random_walk_win": 0.2891207910741715,
+   "median_stop_pct": 5.291745477772165
+  },
+  "2022": {
+   "n": 31,
+   "mean_net_r": 0.02659295614201644,
+   "mean_excess_r": 0.24952420062290778,
+   "win_rate": 0.2903225806451613,
+   "random_walk_win": 0.2858752406595565,
+   "median_stop_pct": 3.2013207044387713
+  },
+  "2023": {
+   "n": 89,
+   "mean_net_r": 0.026281675453151507,
+   "mean_excess_r": 0.11538860559741816,
+   "win_rate": 0.2808988764044944,
+   "random_walk_win": 0.27365693593271195,
+   "median_stop_pct": 3.323112181561621
+  },
+  "2024": {
+   "n": 72,
+   "mean_net_r": -0.2617193610602561,
+   "mean_excess_r": 0.20340663059462097,
+   "win_rate": 0.2361111111111111,
+   "random_walk_win": 0.28076811975885835,
+   "median_stop_pct": 4.392484005206749
+  },
+  "2025": {
+   "n": 100,
+   "mean_net_r": -0.2582096082602712,
+   "mean_excess_r": 0.08532933143406998,
+   "win_rate": 0.21,
+   "random_walk_win": 0.2739145060164152,
+   "median_stop_pct": 4.486771011840565
+  }
+ },
+ "trades_per_week": 1.0797044867559613,
+ "pooled_with_SR1": {
+  "n": 406,
+  "excess": 0.16787614998664277,
+  "absolute": -0.03065405676169924
+ }
+}

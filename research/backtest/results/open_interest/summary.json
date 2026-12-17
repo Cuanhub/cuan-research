@@ -1,0 +1,202 @@
+{
+ "prereg_sha256": "e5c2fffe22bd74c0c156959930aa087608c762c9593106bd06e3e58179c3595f",
+ "first_week_end": "2020-01-19",
+ "last_week_end": "2025-11-30",
+ "weeks": 307,
+ "calibration": {
+  "datasets": 20,
+  "fired_edge": 0,
+  "fired_wrong_way": 0,
+  "passed": true,
+  "mean_null_diff_bps": {
+   "OI1": 5.485001054803147,
+   "OI2": 13.51519445616085
+  }
+ },
+ "tests": {
+  "OI1": {
+   "diff_bps": 0.2670244801301538,
+   "p": 0.9971002899710029,
+   "ci_bps": [
+    -115.76090712457007,
+    119.2669770746461
+   ],
+   "weeks": 123,
+   "halves_bps": [
+    19.690084936951997,
+    -18.842760808033272
+   ],
+   "neighbours_bps": {
+    "L3": 8.211161163565597,
+    "L14": -36.11175403290422
+   },
+   "leave_one_out_bps": {
+    "BTC": 36.53981427616024,
+    "ETH": 2.4076282032258107,
+    "BNB": -10.678436674125562,
+    "SOL": 30.440880177804456,
+    "XRP": -21.09215034946184,
+    "ADA": 33.070696334837436,
+    "DOGE": -19.863207084308982,
+    "AVAX": 2.3120720929316216,
+    "LINK": -34.9484185521067,
+    "DOT": -23.449923699653493
+   },
+   "binding_coin": "LINK",
+   "trade_net_bps": -6.5231740502627105,
+   "trade_harsh_bps": -16.523174050262703,
+   "p_holm": 1.0,
+   "checks": {
+    "holm_p_below_0.05_registered_direction": false,
+    "same_sign_both_halves": false,
+    "trade_net_positive": false,
+    "trade_positive_harsh": false,
+    "neighbours_same_sign": false,
+    "every_coin_left_out_same_sign": false
+   },
+   "verdict": "not established"
+  },
+  "OI2": {
+   "diff_bps": -45.167613438045635,
+   "p": 0.5156484351564844,
+   "ci_bps": [
+    -188.8582640585377,
+    85.21606198323695
+   ],
+   "weeks": 109,
+   "halves_bps": [
+    4.633158860976411,
+    -94.06291714981278
+   ],
+   "neighbours_bps": {
+    "L3": -28.535262503337684,
+    "L14": -45.26381059418322
+   },
+   "leave_one_out_bps": {
+    "BTC": -39.3053428372413,
+    "ETH": -14.731324847417637,
+    "BNB": -20.17947859113363,
+    "SOL": -56.8031249376011,
+    "XRP": -61.08900531513592,
+    "ADA": -31.200247239568007,
+    "DOGE": -84.00184185832559,
+    "AVAX": -29.706337862766976,
+    "LINK": -68.91501036901484,
+    "DOT": -56.32229501930416
+   },
+   "binding_coin": "ETH",
+   "trade_net_bps": 4.574233361843558,
+   "trade_harsh_bps": -5.425766638156438,
+   "p_holm": 1.0,
+   "checks": {
+    "holm_p_below_0.05_registered_direction": false,
+    "same_sign_both_halves": false,
+    "trade_net_positive": true,
+    "trade_positive_harsh": false,
+    "neighbours_same_sign": true,
+    "every_coin_left_out_same_sign": true
+   },
+   "verdict": "not established"
+  }
+ },
+ "cells": {
+  "R<0 G>0": {
+   "n": 518,
+   "mean_excess_bps": -19.85696457890988
+  },
+  "R<0 G<=0": {
+   "n": 610,
+   "mean_excess_bps": -3.5964718679791634
+  },
+  "R>0 G>0": {
+   "n": 625,
+   "mean_excess_bps": -17.770064078390664
+  },
+  "R>0 G<=0": {
+   "n": 380,
+   "mean_excess_bps": 4.857761864163403
+  }
+ },
+ "by_year_diff_bps": {
+  "2020": {
+   "OI1": null,
+   "OI2": null
+  },
+  "2021": {
+   "OI1": 419.58104984871784,
+   "OI2": -296.3292671727724
+  },
+  "2022": {
+   "OI1": -107.87177210992378,
+   "OI2": 96.40977527215185
+  },
+  "2023": {
+   "OI1": 96.78881277057597,
+   "OI2": -47.78794193762613
+  },
+  "2024": {
+   "OI1": -130.88037497949153,
+   "OI2": -155.82751006897468
+  },
+  "2025": {
+   "OI1": 99.48906089771421,
+   "OI2": -38.807098700067215
+  }
+ },
+ "trade_gross_bps": {
+  "OI1": 0.1335122400650769,
+  "OI2": 22.583806719022817
+ },
+ "coverage": {
+  "SOLUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "ETHUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "XRPUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "BNBUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "BTCUSDT": {
+   "first": "2020-09-01",
+   "listed": 2282,
+   "with_oi": 2279
+  },
+  "ADAUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "DOGEUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "AVAXUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "LINKUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  },
+  "DOTUSDT": {
+   "first": "2021-12-01",
+   "listed": 1826,
+   "with_oi": 1824
+  }
+ }
+}

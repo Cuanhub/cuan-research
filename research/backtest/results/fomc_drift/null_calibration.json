@@ -1,0 +1,149 @@
+{
+ "datasets": 20,
+ "fired": 1,
+ "fired_down": 1,
+ "passed": true,
+ "runs": [
+  {
+   "dataset": 0,
+   "verdict": "not established",
+   "p": 0.6701649175412294,
+   "mean_net_bps": 19.575527526626367,
+   "ordinary_mean_bps": 40.966398541576254
+  },
+  {
+   "dataset": 1,
+   "verdict": "not established",
+   "p": 0.20189905047476261,
+   "mean_net_bps": -22.37661536112221,
+   "ordinary_mean_bps": 46.21874675502105
+  },
+  {
+   "dataset": 2,
+   "verdict": "not established",
+   "p": 0.09495252373813093,
+   "mean_net_bps": 115.24260003798052,
+   "ordinary_mean_bps": 28.285932282787588
+  },
+  {
+   "dataset": 3,
+   "verdict": "not established",
+   "p": 0.11944027986006997,
+   "mean_net_bps": 103.73974360252298,
+   "ordinary_mean_bps": 20.496760361535404
+  },
+  {
+   "dataset": 4,
+   "verdict": "not established",
+   "p": 0.39980009995002497,
+   "mean_net_bps": 73.33007706486727,
+   "ordinary_mean_bps": 29.824966640069963
+  },
+  {
+   "dataset": 5,
+   "verdict": "not established",
+   "p": 0.25837081459270367,
+   "mean_net_bps": 80.34802999268474,
+   "ordinary_mean_bps": 22.94113976813469
+  },
+  {
+   "dataset": 6,
+   "verdict": "edge",
+   "p": 0.026986506746626688,
+   "mean_net_bps": 128.28596387372636,
+   "ordinary_mean_bps": 19.02485912217975
+  },
+  {
+   "dataset": 7,
+   "verdict": "not established",
+   "p": 0.800599700149925,
+   "mean_net_bps": 26.713015602046795,
+   "ordinary_mean_bps": 40.3889698868479
+  },
+  {
+   "dataset": 8,
+   "verdict": "not established",
+   "p": 0.7001499250374813,
+   "mean_net_bps": 17.51426923098264,
+   "ordinary_mean_bps": 38.647573598527345
+  },
+  {
+   "dataset": 9,
+   "verdict": "not established",
+   "p": 0.95952023988006,
+   "mean_net_bps": 40.24998327535205,
+   "ordinary_mean_bps": 37.39826163878377
+  },
+  {
+   "dataset": 10,
+   "verdict": "not established",
+   "p": 0.6721639180409795,
+   "mean_net_bps": 14.499051981775322,
+   "ordinary_mean_bps": 35.93254932469569
+  },
+  {
+   "dataset": 11,
+   "verdict": "not established",
+   "p": 0.5282358820589705,
+   "mean_net_bps": 62.3594936295222,
+   "ordinary_mean_bps": 31.408894089081546
+  },
+  {
+   "dataset": 12,
+   "verdict": "not established",
+   "p": 0.38980509745127434,
+   "mean_net_bps": -1.6810711433001653,
+   "ordinary_mean_bps": 43.335432070794006
+  },
+  {
+   "dataset": 13,
+   "verdict": "not established",
+   "p": 0.8580709645177411,
+   "mean_net_bps": 49.30805079416724,
+   "ordinary_mean_bps": 40.66069232035438
+  },
+  {
+   "dataset": 14,
+   "verdict": "not established",
+   "p": 0.36681659170414793,
+   "mean_net_bps": 78.19472615441951,
+   "ordinary_mean_bps": 31.873430464349617
+  },
+  {
+   "dataset": 15,
+   "verdict": "drifts down",
+   "p": 0.02348825587206397,
+   "mean_net_bps": -61.43731369119888,
+   "ordinary_mean_bps": 54.764960329236814
+  },
+  {
+   "dataset": 16,
+   "verdict": "not established",
+   "p": 0.09195402298850575,
+   "mean_net_bps": 115.44048025592404,
+   "ordinary_mean_bps": 24.71844988369794
+  },
+  {
+   "dataset": 17,
+   "verdict": "not established",
+   "p": 0.3473263368315842,
+   "mean_net_bps": 74.229332905555,
+   "ordinary_mean_bps": 26.14784643106681
+  },
+  {
+   "dataset": 18,
+   "verdict": "not established",
+   "p": 0.239880059970015,
+   "mean_net_bps": 89.14673029098144,
+   "ordinary_mean_bps": 29.1707072659401
+  },
+  {
+   "dataset": 19,
+   "verdict": "not established",
+   "p": 0.39980009995002497,
+   "mean_net_bps": 69.63290643446835,
+   "ordinary_mean_bps": 28.172254339007196
+  }
+ ],
+ "prereg_sha256": "d8abdef0de2b44db974f0473a1d29f876424cbae0da68d189655fb876da777e3"
+}

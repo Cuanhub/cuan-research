@@ -1,0 +1,309 @@
+{
+ "prereg_sha256": "64bb4b44372427bcba646f9bb1d13cb65064cb0d54ba2774b6a00ed95d73b2f0",
+ "calibration": {
+  "datasets": 20,
+  "fired_better": 1,
+  "fired_worse": 2,
+  "passed": true,
+  "mechanical_effect": {
+   "LOCK20": {
+    "mean_bps_day": -0.7982893746302526,
+    "se": 0.39598020229610825
+   },
+   "TRAIL20": {
+    "mean_bps_day": -0.9650600688993134,
+    "se": 0.5250377805626703
+   }
+  }
+ },
+ "days": 2507,
+ "first_pnl_day": "2020-01-01",
+ "last_pnl_day": "2026-11-11",
+ "split_day": "2023-06-07",
+ "engine_checks_max_abs": {
+  "BASE": 2.7755575615628914e-17,
+  "LOCK20": 1.3877787807814457e-17,
+  "TRAIL20": 1.3877787807814457e-17,
+  "BASE_vs_exit_study": 0.0
+ },
+ "verdicts": {
+  "LOCK20": {
+   "rule": {
+    "name": "LOCK20",
+    "lock_at": 0.2,
+    "keep": 0.5,
+    "trail": false,
+    "daily_stop": 0.25,
+    "stop_slip_bps": 25.0
+   },
+   "mean_bps_day": -1.3082361605012742,
+   "p": 0.2676732326767323,
+   "ci_lo_bps_day": -3.8162722947160344,
+   "ci_hi_bps_day": 0.807643546626366,
+   "p_holm": 0.2676732326767323,
+   "halves_bps_day": [
+    -1.6152026555543961,
+    -1.0015144553166164
+   ],
+   "neighbours_bps_day": {
+    "LOCK15": -1.7291162485352372,
+    "LOCK30": -1.3696239846927087
+   },
+   "harsh_bps_day": -1.4001311298002814,
+   "usd_per_year_per_1000": -47.75061985829651,
+   "checks": {
+    "holm_p_below_0.05_and_positive": false,
+    "positive_in_both_halves": false,
+    "drawdown_no_deeper_than_base": true,
+    "both_neighbours_positive": false,
+    "positive_under_harsh_fills": false
+   },
+   "verdict": "not established",
+   "given_up": {
+    "exits_with_base_still_holding": 187,
+    "base_pnl_after_pct_of_capital_sum": 40.47469868909583,
+    "base_pnl_after_pct_mean": 0.21644223897912207,
+    "share_where_base_made_more": 0.3582887700534759
+   }
+  },
+  "TRAIL20": {
+   "rule": {
+    "name": "TRAIL20",
+    "lock_at": 0.2,
+    "keep": 0.5,
+    "trail": true,
+    "daily_stop": 0.25,
+    "stop_slip_bps": 25.0
+   },
+   "mean_bps_day": -2.326844631240675,
+   "p": 0.1050894910508949,
+   "ci_lo_bps_day": -5.308243151660925,
+   "ci_hi_bps_day": 0.32608214042695655,
+   "p_holm": 0.2101789821017898,
+   "halves_bps_day": [
+    -2.573501994686617,
+    -2.080383964256811
+   ],
+   "neighbours_bps_day": {
+    "TRAIL15": -3.0961650864780674,
+    "TRAIL30": -2.0915329959046236
+   },
+   "harsh_bps_day": -2.4303201434637476,
+   "usd_per_year_per_1000": -84.92982904028464,
+   "checks": {
+    "holm_p_below_0.05_and_positive": false,
+    "positive_in_both_halves": false,
+    "drawdown_no_deeper_than_base": true,
+    "both_neighbours_positive": false,
+    "positive_under_harsh_fills": false
+   },
+   "verdict": "not established",
+   "given_up": {
+    "exits_with_base_still_holding": 212,
+    "base_pnl_after_pct_of_capital_sum": 66.92509571305185,
+    "base_pnl_after_pct_mean": 0.31568441374081063,
+    "share_where_base_made_more": 0.38207547169811323
+   }
+  }
+ },
+ "rules": {
+  "BASE": {
+   "ann_return_pct": 36.40068077128929,
+   "ann_vol_pct": 32.5902366542074,
+   "sharpe": 1.1169198050787996,
+   "max_drawdown_pct": -15.237437448554891,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 250.01782655786914,
+   "usd_per_year_per_1000": 364.00680771289285,
+   "cost_pct_per_year": 4.455867870965971,
+   "per_year": {
+    "pass_trades": 878.940965297168,
+    "daily_stops": 14.122457120063823,
+    "lock_stops": 0.0,
+    "trades_reached": 0.0
+   }
+  },
+  "LOCK20": {
+   "ann_return_pct": 31.62561878545963,
+   "ann_vol_pct": 27.90248436366455,
+   "sharpe": 1.133433796549079,
+   "max_drawdown_pct": -12.364942302791693,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 217.22034601410218,
+   "usd_per_year_per_1000": 316.2561878545963,
+   "cost_pct_per_year": 4.070070848605184,
+   "per_year": {
+    "pass_trades": 762.0303151176705,
+    "daily_stops": 6.842840047865976,
+    "lock_stops": 28.536098923015558,
+    "trades_reached": 33.92301555644197
+   }
+  },
+  "TRAIL20": {
+   "ann_return_pct": 27.907697867260822,
+   "ann_vol_pct": 27.03525140505168,
+   "sharpe": 1.032270699063894,
+   "max_drawdown_pct": -14.798101377683071,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 191.68383165266542,
+   "usd_per_year_per_1000": 279.0769786726082,
+   "cost_pct_per_year": 3.9909888331023735,
+   "per_year": {
+    "pass_trades": 730.7279617072198,
+    "daily_stops": 4.513362584762665,
+    "lock_stops": 31.884722776226567,
+    "trades_reached": 33.049461507778226
+   }
+  },
+  "LOCK15": {
+   "ann_return_pct": 30.08940646413567,
+   "ann_vol_pct": 26.18935560600154,
+   "sharpe": 1.1489174043381347,
+   "max_drawdown_pct": -11.933277396132013,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 206.66888220709075,
+   "usd_per_year_per_1000": 300.89406464135675,
+   "cost_pct_per_year": 3.9134743069332734,
+   "per_year": {
+    "pass_trades": 723.0115676106901,
+    "daily_stops": 6.697247706422019,
+    "lock_stops": 40.32907857997607,
+    "trades_reached": 47.17191862784205
+   }
+  },
+  "LOCK30": {
+   "ann_return_pct": 31.4015532271609,
+   "ann_vol_pct": 30.406719447323777,
+   "sharpe": 1.0327175636806385,
+   "max_drawdown_pct": -15.48828893951355,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 215.68135326162295,
+   "usd_per_year_per_1000": 314.015532271609,
+   "cost_pct_per_year": 4.243289514000661,
+   "per_year": {
+    "pass_trades": 810.0757877941763,
+    "daily_stops": 9.317909852413244,
+    "lock_stops": 15.869565217391305,
+    "trades_reached": 19.946150777822098
+   }
+  },
+  "TRAIL15": {
+   "ann_return_pct": 25.099678205644345,
+   "ann_vol_pct": 24.485080590666175,
+   "sharpe": 1.0251009022699502,
+   "max_drawdown_pct": -14.641940674945564,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 172.39696783986403,
+   "usd_per_year_per_1000": 250.99678205644344,
+   "cost_pct_per_year": 3.8069476740166786,
+   "per_year": {
+    "pass_trades": 684.2840047865975,
+    "daily_stops": 3.3486238532110093,
+    "lock_stops": 43.38651775029916,
+    "trades_reached": 44.98803350618269
+   }
+  },
+  "TRAIL30": {
+   "ann_return_pct": 28.76658533623741,
+   "ann_vol_pct": 30.006497779390724,
+   "sharpe": 0.9586785351536452,
+   "max_drawdown_pct": -15.50572612460166,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 197.58309435054025,
+   "usd_per_year_per_1000": 287.6658533623741,
+   "cost_pct_per_year": 4.203960030582234,
+   "per_year": {
+    "pass_trades": 791.2943757479059,
+    "daily_stops": 7.716394096529717,
+    "lock_stops": 17.9078579976067,
+    "trades_reached": 19.946150777822098
+   }
+  },
+  "BASE_harsh": {
+   "ann_return_pct": 36.30739294288931,
+   "ann_vol_pct": 32.603200076264265,
+   "sharpe": 1.1136143954568976,
+   "max_drawdown_pct": -15.282129959159963,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 249.3770797474616,
+   "usd_per_year_per_1000": 363.07392942889305,
+   "cost_pct_per_year": 4.455865473370892,
+   "per_year": {
+    "pass_trades": 878.940965297168,
+    "daily_stops": 14.122457120063823,
+    "lock_stops": 0.0,
+    "trades_reached": 0.0
+   }
+  },
+  "LOCK20_harsh": {
+   "ann_return_pct": 31.196914319118285,
+   "ann_vol_pct": 27.923063075858256,
+   "sharpe": 1.117245419471567,
+   "max_drawdown_pct": -12.48878974233535,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 214.2757923233686,
+   "usd_per_year_per_1000": 311.96914319118287,
+   "cost_pct_per_year": 4.0700369135086545,
+   "per_year": {
+    "pass_trades": 762.0303151176705,
+    "daily_stops": 6.842840047865976,
+    "lock_stops": 28.536098923015558,
+    "trades_reached": 33.92301555644197
+   }
+  },
+  "TRAIL20_harsh": {
+   "ann_return_pct": 27.436724419246627,
+   "ann_vol_pct": 27.064723596602423,
+   "sharpe": 1.0137448594779257,
+   "max_drawdown_pct": -14.964922624807475,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 188.4489537508255,
+   "usd_per_year_per_1000": 274.3672441924663,
+   "cost_pct_per_year": 3.990944167610283,
+   "per_year": {
+    "pass_trades": 730.7279617072198,
+    "daily_stops": 4.513362584762665,
+    "lock_stops": 31.884722776226567,
+    "trades_reached": 33.049461507778226
+   }
+  }
+ },
+ "by_year_pnl_pct_of_capital": {
+  "2020": {
+   "BASE": 77.21475373591535,
+   "LOCK20": 68.84521165945205,
+   "TRAIL20": 65.2925410470793
+  },
+  "2021": {
+   "BASE": 72.2801265662224,
+   "LOCK20": 54.39336105789856,
+   "TRAIL20": 42.55640246596399
+  },
+  "2022": {
+   "BASE": 12.411681323202588,
+   "LOCK20": 13.262627400132773,
+   "TRAIL20": 15.72387902967536
+  },
+  "2023": {
+   "BASE": 31.272959888568895,
+   "LOCK20": 28.777818787299214,
+   "TRAIL20": 27.65547159993136
+  },
+  "2024": {
+   "BASE": 28.15254706137278,
+   "LOCK20": 28.820726962583787,
+   "TRAIL20": 13.930495367526424
+  },
+  "2025": {
+   "BASE": 7.330591173364209,
+   "LOCK20": -6.648892364395328,
+   "TRAIL20": -5.15639939077504
+  },
+  "2026": {
+   "BASE": 21.355166809222904,
+   "LOCK20": 29.769492511131112,
+   "TRAIL20": 31.68144153326404
+  }
+ },
+ "seconds": 1.7
+}

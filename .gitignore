@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+# Secrets
+.env
+.env.*
+# Data: experiments download public market data into these folders. It is
+# regenerable, and the committed results record what each run read.
+research/backtest/cache/
+research/levels/data/*
+research/trend/data/
+research/smartmoney/data/
+research/kronos/.venv/
+research/kronos/hf/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

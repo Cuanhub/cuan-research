@@ -1,0 +1,260 @@
+{
+ "family": "vaults",
+ "alpha": 0.025,
+ "prereg_sha256": "8a317274701320b7219aec3576a39fd66ee878ba991365b9b892d876b09f06d0",
+ "universe": {
+  "t": "2026-12-15T07:12:20Z",
+  "leaderboard_sha256": "cd4e478b78be7a00ebd7537ce4eb1fdb2698e588af5fed9edf775af637615b6e",
+  "vaults_sha256": "99693f89119c01e211e692e16b5f6a70a2c2d07bb9a9cfe3d316cd82a6c3edcd",
+  "accounts": 47838,
+  "accounts_bad": 0,
+  "vaults": 9482,
+  "vaults_bad": 0
+ },
+ "calibration": {
+  "datasets": 20,
+  "fired": 0,
+  "passed": true
+ },
+ "decisions": {
+  "HV1": {
+   "months": 10,
+   "mean": -0.07218498402375131,
+   "p": 0.3063693630636936,
+   "p_holm": 0.44845515448455153,
+   "verdict": "not established",
+   "checks": {
+    "holm_p_below_alpha_and_positive": false,
+    "positive_in_both_halves": false,
+    "both_neighbours_positive": false,
+    "beats_control": false,
+    "positive_without_best_month": false
+   },
+   "halves": [
+    -0.04282630431153623,
+    -0.10154366373596639
+   ],
+   "neighbours": [
+    -0.09607434190840063,
+    -0.0647989634006142
+   ],
+   "control_mean": -0.02970662226329184,
+   "without_best_month": -0.09895854294735183
+  },
+  "HV2": {
+   "months": 15,
+   "mean": -0.07794930681368385,
+   "p": 0.1954804519548045,
+   "p_holm": 0.44845515448455153,
+   "verdict": "not established",
+   "checks": {
+    "holm_p_below_alpha_and_positive": false,
+    "positive_in_both_halves": false,
+    "both_neighbours_positive": false,
+    "beats_control": false,
+    "positive_without_best_month": false
+   },
+   "halves": [
+    -0.1452369816351977,
+    -0.019072591344859245
+   ],
+   "neighbours": [
+    -0.05505310905963082,
+    -0.09471190141899251
+   ],
+   "control_mean": -0.07635764051782941,
+   "without_best_month": -0.10759916053417094
+  },
+  "HV3": {
+   "months": 19,
+   "mean": -0.10123959206785195,
+   "p": 0.1494850514948505,
+   "p_holm": 0.44845515448455153,
+   "verdict": "not established",
+   "checks": {
+    "holm_p_below_alpha_and_positive": false,
+    "positive_in_both_halves": false,
+    "both_neighbours_positive": false,
+    "beats_control": true,
+    "positive_without_best_month": false
+   },
+   "halves": [
+    -0.16545126696468285,
+    -0.04344908466070417
+   ],
+   "neighbours": [
+    -0.07220753644880822,
+    -0.12201162608667016
+   ],
+   "control_mean": -0.10542416484968817,
+   "without_best_month": -0.1275211531782971
+  }
+ },
+ "describe": {
+  "vaults_months_used": [
+   "2024-03-01",
+   "2024-04-01",
+   "2024-05-01",
+   "2024-06-01",
+   "2024-07-01",
+   "2024-08-01",
+   "2024-11-01",
+   "2024-12-01",
+   "2025-01-01",
+   "2025-02-01",
+   "2025-03-01",
+   "2025-04-01",
+   "2025-05-01",
+   "2025-06-01",
+   "2025-07-01",
+   "2025-08-01",
+   "2025-09-01",
+   "2025-10-01",
+   "2025-11-01"
+  ],
+  "vaults_months_skipped": 4,
+  "vaults_eligible": {
+   "min": 11,
+   "median": 36.0,
+   "max": 69
+  },
+  "HV1": {
+   "months": 10,
+   "months_held": [
+    "2025-01-01",
+    "2025-03-01",
+    "2025-04-01",
+    "2025-05-01",
+    "2025-06-01",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-09-01",
+    "2025-10-01",
+    "2025-11-01"
+   ],
+   "mean": -0.07218498402375131,
+   "sharpe": -1.2896542247528724,
+   "worst": -0.560018530836162,
+   "share_positive": 0.4,
+   "control_mean": -0.02970662226329184,
+   "corr_btc": 0.12212465020741285,
+   "autocorr_lag1": 0.0819518302281488,
+   "members_staying": 0.4,
+   "members_ended": 0.12000000000000002,
+   "eligible": {
+    "min": 13,
+    "median": 16.5,
+    "max": 37
+   },
+   "rank_ic": {
+    "months": 10,
+    "mean": 0.04790154626811113,
+    "t": 0.5244814104446941,
+    "share_positive": 0.6
+   }
+  },
+  "HV2": {
+   "months": 15,
+   "months_held": [
+    "2024-04-01",
+    "2024-06-01",
+    "2024-11-01",
+    "2024-12-01",
+    "2025-01-01",
+    "2025-02-01",
+    "2025-03-01",
+    "2025-04-01",
+    "2025-05-01",
+    "2025-06-01",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-09-01",
+    "2025-10-01",
+    "2025-11-01"
+   ],
+   "mean": -0.07794930681368385,
+   "sharpe": -1.2235891484909316,
+   "worst": -0.48697387544960175,
+   "share_positive": 0.3333333333333333,
+   "control_mean": -0.07635764051782941,
+   "corr_btc": 0.6080636906785905,
+   "autocorr_lag1": -0.35880516616263086,
+   "members_staying": 0.28571428571428575,
+   "members_ended": 0.14666666666666667,
+   "eligible": {
+    "min": 10,
+    "median": 26.0,
+    "max": 55
+   },
+   "rank_ic": {
+    "months": 15,
+    "mean": 0.021519764877853252,
+    "t": 0.3928826496110881,
+    "share_positive": 0.5333333333333333
+   }
+  },
+  "HV3": {
+   "months": 19,
+   "months_held": [
+    "2024-03-01",
+    "2024-04-01",
+    "2024-05-01",
+    "2024-06-01",
+    "2024-07-01",
+    "2024-08-01",
+    "2024-11-01",
+    "2024-12-01",
+    "2025-01-01",
+    "2025-02-01",
+    "2025-03-01",
+    "2025-04-01",
+    "2025-05-01",
+    "2025-06-01",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-09-01",
+    "2025-10-01",
+    "2025-11-01"
+   ],
+   "mean": -0.10123959206785195,
+   "sharpe": -1.172872580294721,
+   "worst": -0.6273289425116533,
+   "share_positive": 0.3157894736842105,
+   "control_mean": -0.10542416484968817,
+   "corr_btc": 0.6074639783331114,
+   "autocorr_lag1": -0.13649488004883642,
+   "members_staying": 0.14444444444444446,
+   "members_ended": 0.18947368421052632,
+   "eligible": {
+    "min": 11,
+    "median": 36.0,
+    "max": 69
+   },
+   "rank_ic": {
+    "months": 19,
+    "mean": 0.08701467880831586,
+    "t": 1.3146188878193301,
+    "share_positive": 0.631578947368421
+   }
+  },
+  "vaults_btc_mean": 0.017843675526488995
+ },
+ "reference_vaults": {
+  "HLP": {
+   "months": 23,
+   "mean_net": 0.021290385505426553
+  },
+  "picked_1": {
+   "months": 1,
+   "mean_net": 0.109715947457206
+  },
+  "picked_2": {
+   "months": 23,
+   "mean_net": 0.24058666318131333
+  },
+  "picked_3": {
+   "months": 3,
+   "mean_net": 0.04019022650210482
+  }
+ }
+}

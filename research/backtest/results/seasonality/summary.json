@@ -1,0 +1,151 @@
+{
+ "prereg_sha256": "eca4418ed5e8d39489854a13181b19d9a64910a8a3dc5908b377f44072cbca33",
+ "days": 2160,
+ "first_day": "2020-01-02",
+ "last_day": "2025-11-30",
+ "calibration": {
+  "datasets": 20,
+  "fired_edge": 0,
+  "fired_wrong_way": 0,
+  "passed": true,
+  "mechanical_mean_diff_bps": {
+   "SZ1": 2.2303648943596293,
+   "SZ2": -0.1290858542699806,
+   "SZ3": -3.5341410491214296
+  }
+ },
+ "tests": {
+  "SZ1": {
+   "diff_bps": 27.073296168485797,
+   "p": 0.2638736126387361,
+   "ci": [
+    -20.49963616299317,
+    75.40809162244048
+   ],
+   "direction_used": 1,
+   "halves": [
+    39.02858121602856,
+    15.118011120943045
+   ],
+   "per_coin": {
+    "BTC": 30.5080392268017,
+    "ETH": 23.638553110169894
+   },
+   "without_best_year": 12.162563734273627,
+   "best_year": 2024,
+   "trades": 308,
+   "trade_mean_net_bps": 22.25382582445868,
+   "trade_mean_net_harsh_bps": 12.253825824458671,
+   "effect_days": 308,
+   "by_year_diff_bps": {
+    "2020": 97.76029811682945,
+    "2021": -15.324324998292976,
+    "2022": 30.86361148980244,
+    "2023": -35.031946969967166,
+    "2024": 99.0365252528525,
+    "2025": -20.794065042692267
+   },
+   "p_holm": 0.7916208379162083,
+   "checks": {
+    "holm_p_below_0.05_in_direction": false,
+    "same_sign_both_halves": true,
+    "same_sign_btc_and_eth": true,
+    "trade_net_positive": true,
+    "trade_net_positive_harsh": true,
+    "same_sign_without_best_year": true
+   },
+   "verdict": "not established"
+  },
+  "SZ2": {
+   "diff_bps": -4.350585246880192,
+   "p": 0.778022197780222,
+   "ci": [
+    -34.50899718461877,
+    26.05222202840256
+   ],
+   "direction_used": -1,
+   "halves": [
+    -12.488238176445208,
+    3.7945204708188305
+   ],
+   "per_coin": {
+    "BTC": -12.622845072427266,
+    "ETH": 3.921674578666874
+   },
+   "without_best_year": 5.863914828295939,
+   "best_year": 2020,
+   "trades": 309,
+   "trade_mean_net_bps": -53.52505163740098,
+   "trade_mean_net_harsh_bps": -63.52505163740098,
+   "effect_days": 618,
+   "by_year_diff_bps": {
+    "2020": -54.49726503692545,
+    "2021": 21.214858194732074,
+    "2022": -2.69851221145403,
+    "2023": -1.6296109198508328,
+    "2024": -0.27565241235727367,
+    "2025": 13.930068422655282
+   },
+   "p_holm": 1.0,
+   "checks": {
+    "holm_p_below_0.05_in_direction": false,
+    "same_sign_both_halves": false,
+    "same_sign_btc_and_eth": false,
+    "trade_net_positive": false,
+    "trade_net_positive_harsh": false,
+    "same_sign_without_best_year": false
+   },
+   "verdict": "not established"
+  },
+  "SZ3": {
+   "diff_bps": 9.745222064746969,
+   "p": 0.6346365363463654,
+   "ci": [
+    -29.91615697982505,
+    51.19090621980886
+   ],
+   "direction_used": 1,
+   "halves": [
+    59.74744432805767,
+    -40.59310798665372
+   ],
+   "per_coin": {
+    "BTC": -6.829886639165413,
+    "ETH": 26.320330768659343
+   },
+   "without_best_year": -28.86722590489455,
+   "best_year": 2021,
+   "trades": 72,
+   "trade_mean_net_bps": 81.81398099608913,
+   "trade_mean_net_harsh_bps": 71.81398099608913,
+   "effect_days": 283,
+   "by_year_diff_bps": {
+    "2020": -40.564784627013076,
+    "2021": 198.80850190897476,
+    "2022": 17.92091705605065,
+    "2023": -11.983573838227512,
+    "2024": -115.50820995323213,
+    "2025": 9.81019158790873
+   },
+   "p_holm": 1.0,
+   "checks": {
+    "holm_p_below_0.05_in_direction": false,
+    "same_sign_both_halves": false,
+    "same_sign_btc_and_eth": false,
+    "trade_net_positive": true,
+    "trade_net_positive_harsh": true,
+    "same_sign_without_best_year": false
+   },
+   "verdict": "not established"
+  }
+ },
+ "mean_bps_by_weekday": {
+  "Mon": 43.89382582445868,
+  "Tue": 2.606943657571893,
+  "Wed": 59.967072764843344,
+  "Thu": -9.895544528816554,
+  "Fri": 13.188046850139326,
+  "Sat": 20.009260157261874,
+  "Sun": 15.141033200243502
+ }
+}

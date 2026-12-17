@@ -1,0 +1,25 @@
+{
+ "idea": "LF2",
+ "sat_at": {
+  "start_ms": 1764547200000,
+  "end_ms": 1796083200000
+ },
+ "prereg_sha256": "ade9a8c4c0957f8728e22f9cb02c7f77a2d1121210b44cd8f16387e87c343826",
+ "events": 313,
+ "entry_days": 118,
+ "mean_bps": 87.48651631442709,
+ "ci": [
+  -505.70450148353297,
+  688.7850248455828
+ ],
+ "p_one_sided": 0.38176182381761825,
+ "placebo": {
+  "events_with_placebo": 313,
+  "mean_spread_bps": 83.646419420179,
+  "mean_placebo_bps": -14.764011918052695
+ },
+ "condition_1_mean_positive_p_below_0.05": false,
+ "condition_2_listing_specific_spread_positive": true,
+ "verdict": "failed",
+ "share_positive_events": 0.5399361022364217
+}

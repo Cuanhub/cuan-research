@@ -1,0 +1,275 @@
+{
+ "datasets": 20,
+ "fired_better": 1,
+ "fired_worse": 0,
+ "passed": true,
+ "bootstrap_B": 2000,
+ "mechanical_mean_diff": {
+  "RF1": 0.08314715310057422,
+  "RF2": -0.012441537922843322
+ },
+ "prereg_sha256": "6d74a9fb838950910dc383272798399fd90fcc92f294e617952f4757d49e3939",
+ "seed": 20261219,
+ "runs": [
+  {
+   "dataset": 0,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.012840573707275149,
+    "p_holm": 0.9440279860069966
+   },
+   "RF2": {
+    "verdict": "better",
+    "diff": 0.7915593148655641,
+    "p_holm": 0.0029985007496251873
+   }
+  },
+  {
+   "dataset": 1,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.011296907150522839,
+    "p_holm": 0.9625187406296851
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.4140922754319573,
+    "p_holm": 0.37181409295352325
+   }
+  },
+  {
+   "dataset": 2,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.16103169214154472,
+    "p_holm": 0.9465267366316842
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.05846213055779703,
+    "p_holm": 0.9465267366316842
+   }
+  },
+  {
+   "dataset": 3,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.02349999363828667,
+    "p_holm": 0.9255372313843079
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.2910442023941177,
+    "p_holm": 0.6216891554222889
+   }
+  },
+  {
+   "dataset": 4,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.1751228163734162,
+    "p_holm": 0.42328835582208896
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.5935741370816041,
+    "p_holm": 0.030984507746126936
+   }
+  },
+  {
+   "dataset": 5,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.21645442877882126,
+    "p_holm": 0.47876061969015493
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.30459609822943823,
+    "p_holm": 0.47876061969015493
+   }
+  },
+  {
+   "dataset": 6,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.11725092906419327,
+    "p_holm": 0.9565217391304348
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.03906645086365135,
+    "p_holm": 0.9565217391304348
+   }
+  },
+  {
+   "dataset": 7,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.17861251376998366,
+    "p_holm": 0.7076461769115442
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.0025681955003949986,
+    "p_holm": 0.9965017491254373
+   }
+  },
+  {
+   "dataset": 8,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.19728019611212427,
+    "p_holm": 0.6066966516741629
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.11465696324242791,
+    "p_holm": 0.7181409295352323
+   }
+  },
+  {
+   "dataset": 9,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.2220043172848296,
+    "p_holm": 0.3313343328335832
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.6194518684483221,
+    "p_holm": 0.06096951524237881
+   }
+  },
+  {
+   "dataset": 10,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.4512526645085315,
+    "p_holm": 0.06596701649175413
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.08017085667153306,
+    "p_holm": 0.7286356821589205
+   }
+  },
+  {
+   "dataset": 11,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.03736394832968082,
+    "p_holm": 1.0
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.1598754799449195,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "dataset": 12,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.22621481500328489,
+    "p_holm": 0.6746626686656672
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.1531558684947783,
+    "p_holm": 0.6746626686656672
+   }
+  },
+  {
+   "dataset": 13,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.07509301668136603,
+    "p_holm": 1.0
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.07353556068810291,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "dataset": 14,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.18787167968184817,
+    "p_holm": 0.782608695652174
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.06138232968654084,
+    "p_holm": 0.8250874562718641
+   }
+  },
+  {
+   "dataset": 15,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.11688491208255714,
+    "p_holm": 1.0
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.09114219434014198,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "dataset": 16,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.3077149684848859,
+    "p_holm": 0.20789605197401298
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.0619294135564355,
+    "p_holm": 0.815592203898051
+   }
+  },
+  {
+   "dataset": 17,
+   "RF1": {
+    "verdict": "not established",
+    "diff": -0.05397761377237703,
+    "p_holm": 0.7976011994002998
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": -0.44695779136381564,
+    "p_holm": 0.13193403298350825
+   }
+  },
+  {
+   "dataset": 18,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.36806640010480884,
+    "p_holm": 0.09495252373813093
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.06917685520590534,
+    "p_holm": 0.8185907046476761
+   }
+  },
+  {
+   "dataset": 19,
+   "RF1": {
+    "verdict": "not established",
+    "diff": 0.0164500640042895,
+    "p_holm": 0.9560219890054973
+   },
+   "RF2": {
+    "verdict": "not established",
+    "diff": 0.2667638167400973,
+    "p_holm": 0.5727136431784108
+   }
+  }
+ ]
+}

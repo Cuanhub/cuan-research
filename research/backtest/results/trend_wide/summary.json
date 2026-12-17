@@ -1,0 +1,260 @@
+{
+ "prereg_sha256": "05b322c07e8b5ccfc4ceb4bd56c38613e9e55fb34d5402b19b6708e49c2b39ba",
+ "integrity": {
+  "contracts": 930,
+  "missing_days_inside_histories": 2645,
+  "high_below_open_or_close": 0,
+  "low_above_open_or_close": 0,
+  "non_positive": 0
+ },
+ "first_pnl_day": "2020-04-30",
+ "last_pnl_day": "2025-11-30",
+ "days": 2041,
+ "calibration": {
+  "datasets": 20,
+  "fired_better": 0,
+  "fired_worse": 2,
+  "passed": true,
+  "mechanical_diff": {
+   "mean": -0.04174720937014169,
+   "se": 0.03951320769571946
+  }
+ },
+ "verdict": {
+  "diff": -0.6470553430937191,
+  "p": 0.00039996000399960006,
+  "ci": [
+   -1.0055138988433105,
+   -0.28136787722866774
+  ],
+  "halves": [
+   -0.8973982521244781,
+   -0.4013730600657679
+  ],
+  "neighbours": {
+   "WIDE15": -0.6953846698035033,
+   "WIDE40": -0.7102702935788617
+  },
+  "harsh": -0.6558711891909863,
+  "checks": {
+   "p_below_0.05_and_positive": false,
+   "positive_in_both_halves": false,
+   "positive_under_harsh_fills": false,
+   "both_neighbours_positive": false,
+   "wide_mean_positive": true
+  },
+  "verdict": "worse"
+ },
+ "books": {
+  "TEN": {
+   "ann_return_pct": 36.65882515244532,
+   "ann_vol_pct": 31.89659374211437,
+   "sharpe": 1.1493021934829104,
+   "max_drawdown_pct": -16.410150196289862,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 204.9881154414819,
+   "usd_per_year_at_350": 128.3058880335586,
+   "mean_coins_held": 9.489465948064675
+  },
+  "WIDE": {
+   "ann_return_pct": 12.928916209507449,
+   "ann_vol_pct": 25.74215487760416,
+   "sharpe": 0.5022468503891913,
+   "max_drawdown_pct": -20.134821993396912,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 72.29566570850604,
+   "usd_per_year_at_350": 45.25120673327607,
+   "mean_coins_held": 21.975992160705538
+  },
+  "WIDE15": {
+   "ann_return_pct": 12.033692008389602,
+   "ann_vol_pct": 26.51074563247917,
+   "sharpe": 0.4539175236794071,
+   "max_drawdown_pct": -24.507064080860395,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 67.28976818937858,
+   "usd_per_year_at_350": 42.11792202936361,
+   "mean_coins_held": 13.507594316511513
+  },
+  "WIDE40": {
+   "ann_return_pct": 11.161904511819436,
+   "ann_vol_pct": 25.423903170268254,
+   "sharpe": 0.4390318999040487,
+   "max_drawdown_pct": -16.092788354908706,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 62.41492358526979,
+   "usd_per_year_at_350": 39.06666579136803,
+   "mean_coins_held": 34.419892209701125
+  },
+  "TEN_harsh": {
+   "ann_return_pct": 34.25930411697865,
+   "ann_vol_pct": 31.910907583978375,
+   "sharpe": 1.0735922827271556,
+   "max_drawdown_pct": -17.80591837871467,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 191.57051973357102,
+   "usd_per_year_at_350": 119.90756440942528,
+   "mean_coins_held": 9.489465948064675
+  },
+  "WIDE_harsh": {
+   "ann_return_pct": 10.7619141141345,
+   "ann_vol_pct": 25.76339639214953,
+   "sharpe": 0.41772109353616926,
+   "max_drawdown_pct": -22.334208341276273,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 60.17826495054388,
+   "usd_per_year_at_350": 37.66669939947075,
+   "mean_coins_held": 21.975992160705538
+  }
+ },
+ "correlation_wide_ten": 0.9242923142762534,
+ "most_often_in_wide": [
+  [
+   "ETH",
+   2041
+  ],
+  [
+   "BTC",
+   2041
+  ],
+  [
+   "BNB",
+   2041
+  ],
+  [
+   "XRP",
+   2041
+  ],
+  [
+   "ADA",
+   1944
+  ],
+  [
+   "LINK",
+   1817
+  ],
+  [
+   "DOGE",
+   1726
+  ],
+  [
+   "SOL",
+   1716
+  ],
+  [
+   "LTC",
+   1673
+  ],
+  [
+   "AVAX",
+   1528
+  ],
+  [
+   "DOT",
+   1071
+  ],
+  [
+   "MATIC",
+   1054
+  ],
+  [
+   "ETC",
+   953
+  ],
+  [
+   "BCH",
+   884
+  ],
+  [
+   "1000SHIB",
+   880
+  ],
+  [
+   "EOS",
+   870
+  ],
+  [
+   "1000PEPE",
+   823
+  ],
+  [
+   "FIL",
+   776
+  ],
+  [
+   "SUI",
+   735
+  ],
+  [
+   "FTM",
+   711
+  ],
+  [
+   "NEAR",
+   690
+  ],
+  [
+   "AAVE",
+   688
+  ],
+  [
+   "ATOM",
+   636
+  ],
+  [
+   "WLD",
+   614
+  ],
+  [
+   "WIF",
+   595
+  ],
+  [
+   "OP",
+   561
+  ],
+  [
+   "CRV",
+   510
+  ],
+  [
+   "ENA",
+   502
+  ],
+  [
+   "TRX",
+   498
+  ],
+  [
+   "UNI",
+   476
+  ]
+ ],
+ "by_year_pnl_pct": {
+  "2020": {
+   "TEN": 62.99557490747543,
+   "WIDE": 13.641651665255553
+  },
+  "2021": {
+   "TEN": 69.9377538876732,
+   "WIDE": 22.46448708731668
+  },
+  "2022": {
+   "TEN": 12.659486563045458,
+   "WIDE": 11.344540264532268
+  },
+  "2023": {
+   "TEN": 29.842732715629772,
+   "WIDE": 15.37020776221863
+  },
+  "2024": {
+   "TEN": 26.605421661433127,
+   "WIDE": 4.106187505491808
+  },
+  "2025": {
+   "TEN": 2.94714570622491,
+   "WIDE": 5.36859142369109
+  }
+ },
+ "years": 5.5917808219178085
+}

@@ -1,0 +1,275 @@
+{
+ "datasets": 20,
+ "fired_edge": 0,
+ "fired_wrong_way": 14,
+ "passed": true,
+ "bootstrap_B": 2000,
+ "mechanical_mean_sharpe": {
+  "TF1": -0.8569649712690103,
+  "TF2": -0.7083892793387742
+ },
+ "prereg_sha256": "fbe25b69050032aed276c9677c821f812dfa68499ee89346ca68524d02698c5c",
+ "seed": 20261228,
+ "runs": [
+  {
+   "dataset": 0,
+   "TF1": {
+    "verdict": "not established",
+    "sharpe": -0.6239500072607714,
+    "p_holm": 0.2818590704647676
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": -0.5667299081439873,
+    "p_holm": 0.2818590704647676
+   }
+  },
+  {
+   "dataset": 1,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -0.9786259693601074,
+    "p_holm": 0.005997001499250375
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -0.948350024081741,
+    "p_holm": 0.0079960019990005
+   }
+  },
+  {
+   "dataset": 2,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.5203532988538873,
+    "p_holm": 0.0009995002498750624
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": -0.6804408434057363,
+    "p_holm": 0.062468765617191405
+   }
+  },
+  {
+   "dataset": 3,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.2989276459774353,
+    "p_holm": 0.005997001499250375
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -0.8885371412501066,
+    "p_holm": 0.04697651174412794
+   }
+  },
+  {
+   "dataset": 4,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.190356187976392,
+    "p_holm": 0.00399800099950025
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -1.3707603179767085,
+    "p_holm": 0.00399800099950025
+   }
+  },
+  {
+   "dataset": 5,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -0.9108187820543092,
+    "p_holm": 0.025987006496751622
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": -0.754645977015806,
+    "p_holm": 0.06646676661669165
+   }
+  },
+  {
+   "dataset": 6,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.0249342742959708,
+    "p_holm": 0.005997001499250375
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -0.8418998317164395,
+    "p_holm": 0.02148925537231384
+   }
+  },
+  {
+   "dataset": 7,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.4953722456701573,
+    "p_holm": 0.001999000499750125
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -1.1478187153531703,
+    "p_holm": 0.010994502748625687
+   }
+  },
+  {
+   "dataset": 8,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -0.8872180080981226,
+    "p_holm": 0.038980509745127435
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": -0.5879727069997407,
+    "p_holm": 0.13193403298350825
+   }
+  },
+  {
+   "dataset": 9,
+   "TF1": {
+    "verdict": "not established",
+    "sharpe": 0.3560014518874901,
+    "p_holm": 0.7426286856571714
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": 0.40755658713618476,
+    "p_holm": 0.7426286856571714
+   }
+  },
+  {
+   "dataset": 10,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.4436935236863893,
+    "p_holm": 0.0009995002498750624
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -1.446444190615588,
+    "p_holm": 0.0009995002498750624
+   }
+  },
+  {
+   "dataset": 11,
+   "TF1": {
+    "verdict": "not established",
+    "sharpe": -0.5867945970322422,
+    "p_holm": 0.20389805097451275
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": -0.21240347209083363,
+    "p_holm": 0.6326836581709145
+   }
+  },
+  {
+   "dataset": 12,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.357509031816248,
+    "p_holm": 0.0029985007496251873
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -1.4659913760271288,
+    "p_holm": 0.0029985007496251873
+   }
+  },
+  {
+   "dataset": 13,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.0987593473785293,
+    "p_holm": 0.015992003998001
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -0.9254920637553713,
+    "p_holm": 0.0399800099950025
+   }
+  },
+  {
+   "dataset": 14,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.2164142404312408,
+    "p_holm": 0.0029985007496251873
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -0.9117191281674673,
+    "p_holm": 0.009995002498750625
+   }
+  },
+  {
+   "dataset": 15,
+   "TF1": {
+    "verdict": "not established",
+    "sharpe": 0.2948342486767733,
+    "p_holm": 0.9045477261369316
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": 0.29150352160149756,
+    "p_holm": 0.9045477261369316
+   }
+  },
+  {
+   "dataset": 16,
+   "TF1": {
+    "verdict": "not established",
+    "sharpe": -0.6434805276449046,
+    "p_holm": 0.24687656171914044
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": -0.43935648433001623,
+    "p_holm": 0.30634682658670664
+   }
+  },
+  {
+   "dataset": 17,
+   "TF1": {
+    "verdict": "not established",
+    "sharpe": 0.3789625042553252,
+    "p_holm": 0.5997001499250375
+   },
+   "TF2": {
+    "verdict": "not established",
+    "sharpe": 0.39665513686948284,
+    "p_holm": 0.5997001499250375
+   }
+  },
+  {
+   "dataset": 18,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -1.0712242509489391,
+    "p_holm": 0.008995502248875561
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -1.0700635001667185,
+    "p_holm": 0.008995502248875561
+   }
+  },
+  {
+   "dataset": 19,
+   "TF1": {
+    "verdict": "wrong way",
+    "sharpe": -0.8206656917141473,
+    "p_holm": 0.04897551224387806
+   },
+   "TF2": {
+    "verdict": "wrong way",
+    "sharpe": -1.0048751512860905,
+    "p_holm": 0.04897551224387806
+   }
+  }
+ ]
+}

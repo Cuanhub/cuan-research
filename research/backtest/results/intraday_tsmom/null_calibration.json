@@ -1,0 +1,241 @@
+{
+ "datasets": 20,
+ "fired": 0,
+ "summary": {
+  "IT1": {
+   "mean_bps": -8.806048578908857,
+   "se_bps": 0.33573084231508027,
+   "centred": true
+  },
+  "IT2": {
+   "mean_bps": -8.2476493509981,
+   "se_bps": 0.24675476850823186,
+   "centred": true
+  }
+ },
+ "passed": true,
+ "bootstrap_B": 2000,
+ "prereg_sha256": "d8c2110cacaba38dd02545d5aa6567a070fe577a354c50b106e18b1dac4f8545",
+ "runs": [
+  {
+   "dataset": 0,
+   "IT1": {
+    "mean_bps": -6.893363383969559,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -7.242512054753952,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 1,
+   "IT1": {
+    "mean_bps": -7.63501647013526,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.84455955773573,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 2,
+   "IT1": {
+    "mean_bps": -10.339552455577747,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -6.698438376802245,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 3,
+   "IT1": {
+    "mean_bps": -7.681330428761591,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.619106131854398,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 4,
+   "IT1": {
+    "mean_bps": -9.805461649992049,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.474181151184611,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 5,
+   "IT1": {
+    "mean_bps": -8.98454293077723,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -7.821967949154063,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 6,
+   "IT1": {
+    "mean_bps": -9.337527439014577,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.751221126179788,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 7,
+   "IT1": {
+    "mean_bps": -8.408033447356935,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.940075165331042,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 8,
+   "IT1": {
+    "mean_bps": -10.02732783888241,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -9.591466141531688,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 9,
+   "IT1": {
+    "mean_bps": -6.734833836404362,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -7.611057180271588,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 10,
+   "IT1": {
+    "mean_bps": -9.97678364322651,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -10.220616929404787,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 11,
+   "IT1": {
+    "mean_bps": -7.333826037991915,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -7.266814380223114,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 12,
+   "IT1": {
+    "mean_bps": -10.12741556314302,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -9.558736966131605,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 13,
+   "IT1": {
+    "mean_bps": -7.397605884293003,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -7.149885536713458,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 14,
+   "IT1": {
+    "mean_bps": -5.555069668501924,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -5.850729995077974,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 15,
+   "IT1": {
+    "mean_bps": -9.957742282826477,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.287837925686325,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 16,
+   "IT1": {
+    "mean_bps": -10.614783575255485,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -7.479191302724266,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 17,
+   "IT1": {
+    "mean_bps": -9.166636880269559,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -8.10167852768491,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 18,
+   "IT1": {
+    "mean_bps": -9.309730923516065,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -9.326751615107078,
+    "verdict": "wrong way"
+   }
+  },
+  {
+   "dataset": 19,
+   "IT1": {
+    "mean_bps": -10.834387238281488,
+    "verdict": "wrong way"
+   },
+   "IT2": {
+    "mean_bps": -9.116159006409378,
+    "verdict": "wrong way"
+   }
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "datasets": 20,
+ "summary": {
+  "C1": {
+   "fired": 1,
+   "mean": 0.03867240394257737,
+   "se": 0.05916797825651146,
+   "centred": true,
+   "miscalibrated": false
+  },
+  "C2": {
+   "fired": 1,
+   "mean": 0.035037248048695374,
+   "se": 0.05993489724574213,
+   "centred": true,
+   "miscalibrated": false
+  }
+ },
+ "passed": true,
+ "bootstrap_B": 2000,
+ "prereg_sha256": "95722af69075340f7206e505f831b92a3af7cbe42ce2ab125450fd30f5cf6406",
+ "runs": [
+  {
+   "dataset": 0,
+   "C1": {
+    "n": 41,
+    "estimate": 0.07590678570099313,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 39,
+    "estimate": -0.0259737809746684,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 1,
+   "C1": {
+    "n": 40,
+    "estimate": 0.07592964319738886,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 35,
+    "estimate": -0.03974910429506975,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 2,
+   "C1": {
+    "n": 39,
+    "estimate": -0.0892465886530906,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 33,
+    "estimate": -0.06865828749163706,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 3,
+   "C1": {
+    "n": 58,
+    "estimate": 0.1612831338375689,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 52,
+    "estimate": 0.24900951444868696,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 4,
+   "C1": {
+    "n": 42,
+    "estimate": -0.06902052542907822,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 34,
+    "estimate": -0.1702309226778514,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 5,
+   "C1": {
+    "n": 68,
+    "estimate": 0.031032074035152055,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 61,
+    "estimate": 0.01003450001073459,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 6,
+   "C1": {
+    "n": 46,
+    "estimate": 0.24867415678274202,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 36,
+    "estimate": 0.36905960777859037,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 7,
+   "C1": {
+    "n": 46,
+    "estimate": -0.15128493682933175,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 44,
+    "estimate": -0.1288770772236321,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 8,
+   "C1": {
+    "n": 45,
+    "estimate": 0.24739495141666382,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 37,
+    "estimate": 0.2728107590245105,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 9,
+   "C1": {
+    "n": 40,
+    "estimate": 0.1168761465826422,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 38,
+    "estimate": 0.07893254656438763,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 10,
+   "C1": {
+    "n": 38,
+    "estimate": -0.3200765055551457,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 37,
+    "estimate": -0.29871922996370415,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 11,
+   "C1": {
+    "n": 43,
+    "estimate": -0.10585954232789543,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 37,
+    "estimate": -0.1167424758374858,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 12,
+   "C1": {
+    "n": 47,
+    "estimate": -0.35498031379783307,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 46,
+    "estimate": -0.33494176399573605,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 13,
+   "C1": {
+    "n": 38,
+    "estimate": 0.18947819163324753,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 31,
+    "estimate": 0.049761782838969426,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 14,
+   "C1": {
+    "n": 36,
+    "estimate": -0.12191917388061656,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 33,
+    "estimate": -0.01211485001298566,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 15,
+   "C1": {
+    "n": 38,
+    "estimate": 0.029796106226665644,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 37,
+    "estimate": 0.030601406394953914,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 16,
+   "C1": {
+    "n": 32,
+    "estimate": 0.9153154767725975,
+    "verdict": "confirmed"
+   },
+   "C2": {
+    "n": 28,
+    "estimate": 0.9129605083267885,
+    "verdict": "confirmed"
+   }
+  },
+  {
+   "dataset": 17,
+   "C1": {
+    "n": 73,
+    "estimate": 0.06487653311587642,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 69,
+    "estimate": 0.01921058465019178,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 18,
+   "C1": {
+    "n": 58,
+    "estimate": -0.05791492019731308,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 55,
+    "estimate": -0.0252824416813757,
+    "verdict": "not confirmed"
+   }
+  },
+  {
+   "dataset": 19,
+   "C1": {
+    "n": 54,
+    "estimate": -0.11281261377968622,
+    "verdict": "not confirmed"
+   },
+   "C2": {
+    "n": 52,
+    "estimate": -0.07034631490976004,
+    "verdict": "not confirmed"
+   }
+  }
+ ]
+}

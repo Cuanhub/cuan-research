@@ -1,0 +1,320 @@
+{
+ "datasets": 20,
+ "fired_edge": 0,
+ "fired_loses": 1,
+ "passed": true,
+ "mechanical_bps_day": {
+  "MT1": {
+   "mean": -1.8343299612810546,
+   "se": 0.3619671049181155
+  },
+  "MT2": {
+   "mean": 0.7235446719023284,
+   "se": 3.052235880552907
+  }
+ },
+ "prereg_sha256": "43764a6aab840229f6f088b1e9382e489a198cb1332a20259e192635b61a4711",
+ "seed": 20261207,
+ "runs": [
+  {
+   "dataset": 0,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": 0.3439069502025754,
+    "MT2": 6.94912661278988
+   },
+   "p_holm": {
+    "MT1": 1.0,
+    "MT2": 1.0
+   }
+  },
+  {
+   "dataset": 1,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -3.8388878266964697,
+    "MT2": -3.2213313158697083
+   },
+   "p_holm": {
+    "MT1": 0.1797820217978202,
+    "MT2": 0.7419258074192581
+   }
+  },
+  {
+   "dataset": 2,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -3.8991379848436725,
+    "MT2": -13.673943243690896
+   },
+   "p_holm": {
+    "MT1": 0.2863713628637136,
+    "MT2": 0.2863713628637136
+   }
+  },
+  {
+   "dataset": 3,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -2.350656546341724,
+    "MT2": -9.203656799151966
+   },
+   "p_holm": {
+    "MT1": 0.5145485451454854,
+    "MT2": 0.5145485451454854
+   }
+  },
+  {
+   "dataset": 4,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": 0.5450205586689756,
+    "MT2": 11.429117104702646
+   },
+   "p_holm": {
+    "MT1": 1.0,
+    "MT2": 1.0
+   }
+  },
+  {
+   "dataset": 5,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -4.1815243754025255,
+    "MT2": -15.146284766951434
+   },
+   "p_holm": {
+    "MT1": 0.0933906609339066,
+    "MT2": 0.13658634136586342
+   }
+  },
+  {
+   "dataset": 6,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -2.7427321662576007,
+    "MT2": 21.1877074660988
+   },
+   "p_holm": {
+    "MT1": 0.3381661833816618,
+    "MT2": 0.3381661833816618
+   }
+  },
+  {
+   "dataset": 7,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "loses"
+   },
+   "mean_bps_day": {
+    "MT1": -0.44002800088689425,
+    "MT2": -18.864624814059805
+   },
+   "p_holm": {
+    "MT1": 0.8686131386861314,
+    "MT2": 0.0011998800119988001
+   }
+  },
+  {
+   "dataset": 8,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": 1.2310777450129793,
+    "MT2": 7.2844000676084795
+   },
+   "p_holm": {
+    "MT1": 1.0,
+    "MT2": 1.0
+   }
+  },
+  {
+   "dataset": 9,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -3.186775184998544,
+    "MT2": 14.537961865282517
+   },
+   "p_holm": {
+    "MT1": 0.23817618238176183,
+    "MT2": 0.31796820317968205
+   }
+  },
+  {
+   "dataset": 10,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -1.3040093557716188,
+    "MT2": -10.79908144854942
+   },
+   "p_holm": {
+    "MT1": 0.5500449955004499,
+    "MT2": 0.46415358464153583
+   }
+  },
+  {
+   "dataset": 11,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -1.7973648810205451,
+    "MT2": 11.003588538449087
+   },
+   "p_holm": {
+    "MT1": 0.8061193880611939,
+    "MT2": 0.8061193880611939
+   }
+  },
+  {
+   "dataset": 12,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -2.8247858840008333,
+    "MT2": -1.2318380043813526
+   },
+   "p_holm": {
+    "MT1": 0.32016798320167983,
+    "MT2": 0.9128087191280871
+   }
+  },
+  {
+   "dataset": 13,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -3.677055680252492,
+    "MT2": 4.078727210957753
+   },
+   "p_holm": {
+    "MT1": 0.19918008199180082,
+    "MT2": 0.763023697630237
+   }
+  },
+  {
+   "dataset": 14,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -2.2044767750397747,
+    "MT2": 6.63520062138793
+   },
+   "p_holm": {
+    "MT1": 0.507949205079492,
+    "MT2": 0.6191380861913809
+   }
+  },
+  {
+   "dataset": 15,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -1.689234429765337,
+    "MT2": -19.262709266261478
+   },
+   "p_holm": {
+    "MT1": 0.48865113488651135,
+    "MT2": 0.060193980601939805
+   }
+  },
+  {
+   "dataset": 16,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": 0.34243687868261413,
+    "MT2": 17.233404186596008
+   },
+   "p_holm": {
+    "MT1": 0.9017098290170983,
+    "MT2": 0.7205279472052795
+   }
+  },
+  {
+   "dataset": 17,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -0.6210207447733023,
+    "MT2": 24.753128671601555
+   },
+   "p_holm": {
+    "MT1": 0.8262173782621738,
+    "MT2": 0.36496350364963503
+   }
+  },
+  {
+   "dataset": 18,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -2.337199154250841,
+    "MT2": -6.023794595670087
+   },
+   "p_holm": {
+    "MT1": 0.5575442455754425,
+    "MT2": 0.5842415758424158
+   }
+  },
+  {
+   "dataset": 19,
+   "verdicts": {
+    "MT1": "not established",
+    "MT2": "not established"
+   },
+   "mean_bps_day": {
+    "MT1": -2.0541523678860694,
+    "MT2": -13.194204652841949
+   },
+   "p_holm": {
+    "MT1": 0.270972902709729,
+    "MT2": 0.270972902709729
+   }
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "datasets": 20,
+ "fired_better": 3,
+ "fired_worse": 0,
+ "passed": false,
+ "bootstrap_B": 2000,
+ "mechanical_mean_diff": 0.17181557510774825,
+ "prereg_sha256": "cd56871e279840f24f626def44244bbde94d1f19b1e10ddb7d93fb8bd9f999fd",
+ "seed": 20270502,
+ "runs": [
+  {
+   "dataset": 0,
+   "verdict": "not established",
+   "diff": 0.21002233031368456,
+   "p": 0.2283858070964518
+  },
+  {
+   "dataset": 1,
+   "verdict": "not established",
+   "diff": -0.024766010813484063,
+   "p": 0.9305347326336831
+  },
+  {
+   "dataset": 2,
+   "verdict": "not established",
+   "diff": 0.475686585647628,
+   "p": 0.021989005497251374
+  },
+  {
+   "dataset": 3,
+   "verdict": "not established",
+   "diff": 0.0665396011334386,
+   "p": 0.7571214392803598
+  },
+  {
+   "dataset": 4,
+   "verdict": "not established",
+   "diff": -0.032958357251335446,
+   "p": 0.8745627186406797
+  },
+  {
+   "dataset": 5,
+   "verdict": "not established",
+   "diff": 0.11765527912617901,
+   "p": 0.4897551224387806
+  },
+  {
+   "dataset": 6,
+   "verdict": "better",
+   "diff": 0.46998117707661213,
+   "p": 0.015492253873063468
+  },
+  {
+   "dataset": 7,
+   "verdict": "not established",
+   "diff": 0.1638218140407966,
+   "p": 0.34132933533233384
+  },
+  {
+   "dataset": 8,
+   "verdict": "not established",
+   "diff": 0.09729365767677084,
+   "p": 0.6241879060469765
+  },
+  {
+   "dataset": 9,
+   "verdict": "not established",
+   "diff": 0.033631613958410966,
+   "p": 0.8605697151424287
+  },
+  {
+   "dataset": 10,
+   "verdict": "not established",
+   "diff": -0.01025321920035327,
+   "p": 0.9585207396301849
+  },
+  {
+   "dataset": 11,
+   "verdict": "not established",
+   "diff": 0.47119705653768135,
+   "p": 0.014492753623188406
+  },
+  {
+   "dataset": 12,
+   "verdict": "not established",
+   "diff": 0.09451560427824213,
+   "p": 0.6421789105447276
+  },
+  {
+   "dataset": 13,
+   "verdict": "better",
+   "diff": 0.711326427863014,
+   "p": 0.0009995002498750624
+  },
+  {
+   "dataset": 14,
+   "verdict": "not established",
+   "diff": 0.036397080857844794,
+   "p": 0.8555722138930535
+  },
+  {
+   "dataset": 15,
+   "verdict": "not established",
+   "diff": 0.15732749515848285,
+   "p": 0.456271864067966
+  },
+  {
+   "dataset": 16,
+   "verdict": "better",
+   "diff": 0.5196834341278116,
+   "p": 0.010494752623688156
+  },
+  {
+   "dataset": 17,
+   "verdict": "not established",
+   "diff": -0.12459547528915671,
+   "p": 0.5237381309345327
+  },
+  {
+   "dataset": 18,
+   "verdict": "not established",
+   "diff": -0.06174101590183556,
+   "p": 0.7891054472763618
+  },
+  {
+   "dataset": 19,
+   "verdict": "not established",
+   "diff": 0.06554642281453242,
+   "p": 0.7166416791604198
+  }
+ ]
+}

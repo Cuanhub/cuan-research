@@ -1,0 +1,124 @@
+{
+ "prereg_sha256": "d8c2110cacaba38dd02545d5aa6567a070fe577a354c50b106e18b1dac4f8545",
+ "days": {
+  "BTC": 2161,
+  "ETH": 2161
+ },
+ "calibration": {
+  "datasets": 20,
+  "fired": 0,
+  "summary": {
+   "IT1": {
+    "mean_bps": -8.806048578908857,
+    "se_bps": 0.33573084231508027,
+    "centred": true
+   },
+   "IT2": {
+    "mean_bps": -8.2476493509981,
+    "se_bps": 0.24675476850823186,
+    "centred": true
+   }
+  },
+  "passed": true
+ },
+ "tests": {
+  "IT1": {
+   "mean_bps": -7.757137178119475,
+   "p": 0.00019998000199980003,
+   "ci_bps": [
+    -11.066087090263464,
+    -4.221699006064135
+   ],
+   "days": 2161,
+   "halves_bps": [
+    -7.225697478431499,
+    -8.288085259213846
+   ],
+   "harsh_bps": -27.75713717811948,
+   "coin_bps": {
+    "BTC": -8.911666581667916,
+    "ETH": -6.575095566282558
+   },
+   "without_best_year_bps": -9.336655021473664,
+   "gross_bps": 0.8828628218805264,
+   "hit_rate_gross": 0.3277777777777778,
+   "p_holm": 0.00039996000399960006,
+   "checks": {
+    "holm_p_below_0.05_positive": false,
+    "positive_both_halves": false,
+    "positive_harsh": false,
+    "positive_each_coin": false,
+    "positive_without_best_year": false
+   },
+   "verdict": "wrong way"
+  },
+  "IT2": {
+   "mean_bps": -1.3387639984009274,
+   "p": 0.36146385361463856,
+   "ci_bps": [
+    -4.074408766040739,
+    1.689635840761342
+   ],
+   "days": 2161,
+   "halves_bps": [
+    5.050948642565405,
+    -7.722565711854803
+   ],
+   "harsh_bps": -21.33876399840093,
+   "coin_bps": {
+    "BTC": -0.6379019208258696,
+    "ETH": -2.041392895560028
+   },
+   "without_best_year_bps": -3.399534477040574,
+   "gross_bps": 7.301236001599074,
+   "hit_rate_gross": 0.34837962962962965,
+   "p_holm": 0.36146385361463856,
+   "checks": {
+    "holm_p_below_0.05_positive": false,
+    "positive_both_halves": false,
+    "positive_harsh": false,
+    "positive_each_coin": false,
+    "positive_without_best_year": false
+   },
+   "verdict": "not established"
+  }
+ },
+ "gross_bps_by_year": {
+  "2020": {
+   "IT1 BTC": 5.766405034611097,
+   "IT1 ETH": 11.543285857849549,
+   "IT2 BTC": 14.921633401082817,
+   "IT2 ETH": 12.677311413317536
+  },
+  "2021": {
+   "IT1 BTC": -5.603770458185033,
+   "IT1 ETH": 0.7702500750107104,
+   "IT2 BTC": 15.811241204887112,
+   "IT2 ETH": 19.071470686731903
+  },
+  "2022": {
+   "IT1 BTC": -2.0040273699604865,
+   "IT1 ETH": -2.535652584122507,
+   "IT2 BTC": 9.324774859301558,
+   "IT2 ETH": 9.464237481703394
+  },
+  "2023": {
+   "IT1 BTC": 0.4708368905911087,
+   "IT1 ETH": -1.582838010480662,
+   "IT2 BTC": 1.0061947684719106,
+   "IT2 ETH": 0.9732516486622802
+  },
+  "2024": {
+   "IT1 BTC": -0.5415008272868286,
+   "IT1 ETH": 3.5908261311356457,
+   "IT2 BTC": 5.249716225600885,
+   "IT2 ETH": 0.8380653842759276
+  },
+  "2025": {
+   "IT1 BTC": 0.31618059683330596,
+   "IT1 ETH": 0.44957816572561987,
+   "IT2 BTC": 1.1222531949995824,
+   "IT2 ETH": -4.346495760946587
+  }
+ }
+}

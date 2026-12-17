@@ -1,0 +1,596 @@
+{
+ "prereg_sha256": "43764a6aab840229f6f088b1e9382e489a198cb1332a20259e192635b61a4711",
+ "integrity": {
+  "coins": 223,
+  "delisted": 55,
+  "missing_days_inside_histories": 0,
+  "gaps": 0,
+  "excluded": {
+   "BTC": "trend book coin",
+   "ETH": "trend book coin",
+   "SOL": "trend book coin",
+   "AVAX": "trend book coin",
+   "BNB": "trend book coin",
+   "DOGE": "trend book coin",
+   "LINK": "trend book coin",
+   "XRP": "trend book coin",
+   "DOT": "trend book coin",
+   "ADA": "trend book coin",
+   "JELLY": "56 traded days, usable True",
+   "XTEN": "38 traded days, usable True"
+  }
+ },
+ "first_day": "2023-05-12",
+ "last_day": "2026-12-03",
+ "days": 1302,
+ "eligible_per_day": {
+  "median": 24.0,
+  "max": 73
+ },
+ "calibration": {
+  "datasets": 20,
+  "fired_edge": 0,
+  "fired_loses": 1,
+  "passed": true,
+  "mechanical_bps_day": {
+   "MT1": {
+    "mean": -1.8343299612810546,
+    "se": 0.3619671049181155
+   },
+   "MT2": {
+    "mean": 0.7235446719023284,
+    "se": 3.052235880552907
+   }
+  }
+ },
+ "verdicts": {
+  "MT1": {
+   "rule": {
+    "name": "MT1",
+    "kind": "mt1",
+    "lookbacks": [
+     14,
+     28,
+     56
+    ],
+    "breakout": 28,
+    "slip_bps": 30.0
+   },
+   "mean_bps_day": 2.6599141651570353,
+   "p": 0.3477652234776522,
+   "ci_lo_bps_day": -2.600213259085136,
+   "ci_hi_bps_day": 8.725616932957323,
+   "p_holm": 0.628937106289371,
+   "halves_bps_day": [
+    4.956593198697939,
+    0.3632351316161326
+   ],
+   "harsh_bps_day": 0.6316473375393812,
+   "neighbours_bps_day": {
+    "MT1_fast": 1.8801686011213798,
+    "MT1_slow": 0.757583931018608
+   },
+   "without_best_bps_day": 0.9352042987436988,
+   "checks": {
+    "holm_p_below_0.05_and_positive": false,
+    "positive_in_both_halves": true,
+    "positive_under_harsh_slippage": true,
+    "both_neighbours_positive": true,
+    "positive_without_its_best_coin": true
+   },
+   "verdict": "not established",
+   "best_coin": "RUNE"
+  },
+  "MT2": {
+   "rule": {
+    "name": "MT2",
+    "kind": "mt2",
+    "lookbacks": [
+     14,
+     28,
+     56
+    ],
+    "breakout": 28,
+    "slip_bps": 30.0
+   },
+   "mean_bps_day": -10.046124250322414,
+   "p": 0.3144685531446855,
+   "ci_lo_bps_day": -29.5827903918127,
+   "ci_hi_bps_day": 9.785223802787907,
+   "p_holm": 0.628937106289371,
+   "halves_bps_day": [
+    -0.7637453878232152,
+    -19.328503112821608
+   ],
+   "harsh_bps_day": -11.172455211711972,
+   "neighbours_bps_day": {
+    "MT2_14": -14.717240207929962,
+    "MT2_56": -9.10410584789092
+   },
+   "without_best_bps_day": -10.918959030670853,
+   "checks": {
+    "holm_p_below_0.05_and_positive": false,
+    "positive_in_both_halves": false,
+    "positive_under_harsh_slippage": false,
+    "both_neighbours_positive": false,
+    "positive_without_its_best_coin": false
+   },
+   "verdict": "not established",
+   "best_coin": "SUI"
+  }
+ },
+ "rules": {
+  "MT1": {
+   "ann_return_pct": 9.70868670282318,
+   "ann_vol_pct": 17.50220991394419,
+   "sharpe": 0.5547120478247818,
+   "max_drawdown_pct": -18.385655907220176,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 34.6320824303446,
+   "usd_per_year_at_350": 33.980403459881124,
+   "skew": 0.5249832087437707,
+   "time_in_market": 0.9178187403993856,
+   "best_coins": [
+    [
+     "RUNE",
+     23.419570632928924
+    ],
+    [
+     "PUMP",
+     7.376950382446388
+    ],
+    [
+     "ACE",
+     6.226050475699246
+    ],
+    [
+     "SUI",
+     4.240031205990843
+    ],
+    [
+     "INJ",
+     3.1733542340615553
+    ]
+   ],
+   "worst_coins": [
+    [
+     "DYDX",
+     -5.633890090830913
+    ],
+    [
+     "OP",
+     -5.412246987160144
+    ],
+    [
+     "FARTCOIN",
+     -3.3716049687047223
+    ],
+    [
+     "LDO",
+     -2.7974295934562394
+    ],
+    [
+     "SNX",
+     -2.543059105312796
+    ]
+   ],
+   "best_coin_share_of_total": 0.6762391686966165,
+   "corr_with_trend_book": 0.6254898952279353,
+   "sleeve_150_compounded_end": 200.83766715919984,
+   "sleeve_150_compounded_low": 135.05948622199597
+  },
+  "MT2": {
+   "ann_return_pct": -36.66835351367681,
+   "ann_vol_pct": 73.70902396662642,
+   "sharpe": -0.4974744141270858,
+   "max_drawdown_pct": -122.61506730317777,
+   "k1_would_fire": true,
+   "total_pnl_pct_of_capital": -130.8005377391978,
+   "usd_per_year_at_350": -128.33923729786883,
+   "skew": -0.32448539683282673,
+   "time_in_market": 0.9477726574500768,
+   "best_coins": [
+    [
+     "SUI",
+     13.218048376797867
+    ],
+    [
+     "LIT",
+     12.709300876246502
+    ],
+    [
+     "kPEPE",
+     11.991140961459704
+    ],
+    [
+     "VVV",
+     11.417476106272463
+    ],
+    [
+     "ENA",
+     11.223676681384118
+    ]
+   ],
+   "worst_coins": [
+    [
+     "GRASS",
+     -12.1507680363964
+    ],
+    [
+     "INJ",
+     -11.220230674378827
+    ],
+    [
+     "TIA",
+     -9.747572104187098
+    ],
+    [
+     "JUP",
+     -9.056314444407212
+    ],
+    [
+     "JTO",
+     -8.862876710549362
+    ]
+   ],
+   "best_coin_share_of_total": NaN,
+   "corr_with_trend_book": 0.24119677049405058,
+   "sleeve_150_compounded_end": 15.137832975424557,
+   "sleeve_150_compounded_low": 14.96876503275546
+  },
+  "MT1_fast": {
+   "ann_return_pct": 6.8626153940930354,
+   "ann_vol_pct": 17.29686649417882,
+   "sharpe": 0.39675483396964517,
+   "max_drawdown_pct": -22.300838285579538,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 24.479795186600363,
+   "usd_per_year_at_350": 24.019153879325625,
+   "skew": 0.4570998662268453,
+   "time_in_market": 0.9178187403993856,
+   "best_coins": [
+    [
+     "RUNE",
+     23.588220347864343
+    ],
+    [
+     "PUMP",
+     7.84096773049295
+    ],
+    [
+     "ACE",
+     6.001088411669826
+    ],
+    [
+     "SUI",
+     3.6730588794664474
+    ],
+    [
+     "kPEPE",
+     3.557624872791066
+    ]
+   ],
+   "worst_coins": [
+    [
+     "DYDX",
+     -6.337620043776165
+    ],
+    [
+     "OP",
+     -4.871210300899082
+    ],
+    [
+     "LDO",
+     -3.4078382742636117
+    ],
+    [
+     "FARTCOIN",
+     -3.0027624553451275
+    ],
+    [
+     "JTO",
+     -2.934963334105428
+    ]
+   ],
+   "best_coin_share_of_total": 0.9635791544847535,
+   "corr_with_trend_book": 0.5706984780291607,
+   "sleeve_150_compounded_end": 181.6775602048012,
+   "sleeve_150_compounded_low": 134.58887484606544
+  },
+  "MT1_slow": {
+   "ann_return_pct": 2.765181348217919,
+   "ann_vol_pct": 16.258903765049787,
+   "sharpe": 0.1700718196119695,
+   "max_drawdown_pct": -23.445879939474057,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 9.863742781862275,
+   "usd_per_year_at_350": 9.678134718762717,
+   "skew": -0.09613294021044697,
+   "time_in_market": 0.8748079877112135,
+   "best_coins": [
+    [
+     "PUMP",
+     6.155152752858065
+    ],
+    [
+     "ACE",
+     5.38331742422303
+    ],
+    [
+     "SUI",
+     3.9216408956050706
+    ],
+    [
+     "kSHIB",
+     3.1763637878326025
+    ],
+    [
+     "ZEC",
+     3.0875341442815656
+    ]
+   ],
+   "worst_coins": [
+    [
+     "DYDX",
+     -4.790255448446115
+    ],
+    [
+     "WIF",
+     -4.541266690640949
+    ],
+    [
+     "KAITO",
+     -3.3794919837036335
+    ],
+    [
+     "FARTCOIN",
+     -2.9975027621847703
+    ],
+    [
+     "TIA",
+     -2.373515575790997
+    ]
+   ],
+   "best_coin_share_of_total": 0.6240179705594442,
+   "corr_with_trend_book": 0.5841222412156026,
+   "sleeve_150_compounded_end": 157.92572439958175,
+   "sleeve_150_compounded_low": 141.58157485354744
+  },
+  "MT2_14": {
+   "ann_return_pct": -53.717926758944365,
+   "ann_vol_pct": 83.51365417585349,
+   "sharpe": -0.6432232823369374,
+   "max_drawdown_pct": -148.19835537904038,
+   "k1_would_fire": true,
+   "total_pnl_pct_of_capital": -191.6184675072481,
+   "usd_per_year_at_350": -188.01274365630528,
+   "skew": -0.27078373320862215,
+   "time_in_market": 0.9662058371735791,
+   "best_coins": [
+    [
+     "SUI",
+     23.89758462964441
+    ],
+    [
+     "VVV",
+     13.289312545688292
+    ],
+    [
+     "PUMP",
+     12.509049214370425
+    ],
+    [
+     "LIT",
+     10.846323037706593
+    ],
+    [
+     "RUNE",
+     10.712019535095958
+    ]
+   ],
+   "worst_coins": [
+    [
+     "TIA",
+     -18.026100890626644
+    ],
+    [
+     "GRASS",
+     -15.116662661185181
+    ],
+    [
+     "PURR",
+     -14.223977023162554
+    ],
+    [
+     "INJ",
+     -14.08732814475291
+    ],
+    [
+     "JUP",
+     -13.090144367009158
+    ]
+   ],
+   "best_coin_share_of_total": NaN,
+   "corr_with_trend_book": 0.14898696861292707,
+   "sleeve_150_compounded_end": 6.221570958627179,
+   "sleeve_150_compounded_low": 6.221570958627179
+  },
+  "MT2_56": {
+   "ann_return_pct": -33.22998634480186,
+   "ann_vol_pct": 63.23231130433115,
+   "sharpe": -0.5255222473976804,
+   "max_drawdown_pct": -114.57658600062648,
+   "k1_would_fire": true,
+   "total_pnl_pct_of_capital": -118.53545813953978,
+   "usd_per_year_at_350": -116.3049522068065,
+   "skew": -0.5605599527077433,
+   "time_in_market": 0.7972350230414746,
+   "best_coins": [
+    [
+     "SUI",
+     14.276624759715038
+    ],
+    [
+     "RUNE",
+     10.059668745340907
+    ],
+    [
+     "CFX",
+     9.59259090517204
+    ],
+    [
+     "WLD",
+     8.976623390339395
+    ],
+    [
+     "VVV",
+     7.824388168883218
+    ]
+   ],
+   "worst_coins": [
+    [
+     "INJ",
+     -9.625520149386606
+    ],
+    [
+     "PENDLE",
+     -8.808527859792385
+    ],
+    [
+     "EIGEN",
+     -8.696395608871965
+    ],
+    [
+     "MERL",
+     -8.367629387703968
+    ],
+    [
+     "TIA",
+     -7.790680822651269
+    ]
+   ],
+   "best_coin_share_of_total": NaN,
+   "corr_with_trend_book": 0.2879172421927839,
+   "sleeve_150_compounded_end": 22.14121402258073,
+   "sleeve_150_compounded_low": 22.14121402258073
+  },
+  "MT1_harsh": {
+   "ann_return_pct": 2.3055127820187415,
+   "ann_vol_pct": 17.518034783694812,
+   "sharpe": 0.13160795776959147,
+   "max_drawdown_pct": -30.48037857951541,
+   "k1_would_fire": true,
+   "total_pnl_pct_of_capital": 8.224048334762744,
+   "usd_per_year_at_350": 8.069294737065595,
+   "skew": 0.5250027172688794,
+   "time_in_market": 0.9178187403993856,
+   "best_coins": [
+    [
+     "RUNE",
+     22.703572425112206
+    ],
+    [
+     "PUMP",
+     7.033012034303258
+    ],
+    [
+     "ACE",
+     6.116694936841035
+    ],
+    [
+     "SUI",
+     3.6411128921975378
+    ],
+    [
+     "ZEC",
+     2.803215161985548
+    ]
+   ],
+   "worst_coins": [
+    [
+     "DYDX",
+     -6.299645916467099
+    ],
+    [
+     "OP",
+     -6.0582017906658265
+    ],
+    [
+     "FARTCOIN",
+     -3.8815508706281436
+    ],
+    [
+     "LDO",
+     -3.3759439170382044
+    ],
+    [
+     "TIA",
+     -3.1006797643486785
+    ]
+   ],
+   "best_coin_share_of_total": 2.7606321729828736,
+   "corr_with_trend_book": 0.6250349099236036,
+   "sleeve_150_compounded_end": 154.21373411839346,
+   "sleeve_150_compounded_low": 127.35215289838379
+  },
+  "MT2_harsh": {
+   "ann_return_pct": -40.7794615227487,
+   "ann_vol_pct": 73.70263206489736,
+   "sharpe": -0.553297221282968,
+   "max_drawdown_pct": -129.8253562589798,
+   "k1_would_fire": true,
+   "total_pnl_pct_of_capital": -145.46536685648988,
+   "usd_per_year_at_350": -142.72811532962044,
+   "skew": -0.32678533063148685,
+   "time_in_market": 0.9477726574500768,
+   "best_coins": [
+    [
+     "SUI",
+     12.93248524012371
+    ],
+    [
+     "LIT",
+     12.54736771423256
+    ],
+    [
+     "kPEPE",
+     11.64936306466441
+    ],
+    [
+     "VVV",
+     11.22554442971682
+    ],
+    [
+     "ENA",
+     10.94505833598342
+    ]
+   ],
+   "worst_coins": [
+    [
+     "GRASS",
+     -12.416153723982609
+    ],
+    [
+     "INJ",
+     -11.550325368091865
+    ],
+    [
+     "TIA",
+     -9.960711485487124
+    ],
+    [
+     "JUP",
+     -9.331790038447982
+    ],
+    [
+     "JTO",
+     -9.200587490732243
+    ]
+   ],
+   "best_coin_share_of_total": NaN,
+   "corr_with_trend_book": 0.24076500197437262,
+   "sleeve_150_compounded_end": 13.069464235338293,
+   "sleeve_150_compounded_low": 13.067094889231523
+  }
+ }
+}

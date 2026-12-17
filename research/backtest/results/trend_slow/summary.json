@@ -1,0 +1,105 @@
+{
+ "prereg_sha256": "d1711a50e7937022bbb60555e52d5516d0d8a7cbc2879cc0a9de4e26ad627d67",
+ "first_pnl_day": "2020-04-30",
+ "last_pnl_day": "2025-11-30",
+ "days": 2041,
+ "calibration": {
+  "datasets": 20,
+  "fired_better": 2,
+  "fired_worse": 2,
+  "passed": true,
+  "mechanical_mean_diff": 0.09973519379696857
+ },
+ "verdict": {
+  "diff": -0.35147967331157615,
+  "p": 0.015498450154984501,
+  "ci": [
+   -0.7938428496145961,
+   0.05686124919500852
+  ],
+  "offset": 0.172,
+  "halves": [
+   -0.414063909505179,
+   -0.2907927959592574
+  ],
+  "harsh": -0.34371167144379056,
+  "neighbours": {
+   "SLOW60/120/240": -0.12579859358812562,
+   "SLOW120/240/365": -0.1387569101960766
+  },
+  "wide": -0.2336128680320676,
+  "mean": 0.0005655614728330377,
+  "checks": {
+   "p_below_0.05_and_above_offset": false,
+   "positive_in_both_halves": false,
+   "positive_under_harsh_fills": false,
+   "both_neighbours_positive": false,
+   "positive_on_point_in_time_top25": false,
+   "mix_mean_positive": true
+  },
+  "verdict": "worse"
+ },
+ "books": {
+  "BASE": {
+   "ann_return_pct": 36.65882515244532,
+   "ann_vol_pct": 31.89659374211437,
+   "sharpe": 1.1493021934829104,
+   "max_drawdown_pct": -16.410150196289862,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 204.9881154414819,
+   "usd_per_year_at_350": 128.3058880335586
+  },
+  "SLOW": {
+   "ann_return_pct": 4.627162364366436,
+   "ann_vol_pct": 29.590099844671265,
+   "sharpe": 0.15637535488748003,
+   "max_drawdown_pct": -34.76757726341386,
+   "k1_would_fire": true,
+   "total_pnl_pct_of_capital": 25.8740777689641,
+   "usd_per_year_at_350": 16.195068275282527
+  },
+  "MIX": {
+   "ann_return_pct": 20.642993758405876,
+   "ann_vol_pct": 25.874167796081693,
+   "sharpe": 0.7978225201713343,
+   "max_drawdown_pct": -20.2827042939272,
+   "k1_would_fire": false,
+   "total_pnl_pct_of_capital": 115.43109660522299,
+   "usd_per_year_at_350": 72.25047815442056
+  }
+ },
+ "correlation_slow_base": 0.41582119110915844,
+ "slow_flat_share": 0.12052915237628613,
+ "by_year_pnl_pct": {
+  "2020": {
+   "BASE": 62.99557490747543,
+   "SLOW": 0.0,
+   "MIX": 31.497787453737715
+  },
+  "2021": {
+   "BASE": 69.9377538876732,
+   "SLOW": 50.77995183204101,
+   "MIX": 60.35885285985712
+  },
+  "2022": {
+   "BASE": 12.659486563045458,
+   "SLOW": 1.9692142091102192,
+   "MIX": 7.3143503860778445
+  },
+  "2023": {
+   "BASE": 29.842732715629772,
+   "SLOW": -19.42872847531452,
+   "MIX": 5.207002120157631
+  },
+  "2024": {
+   "BASE": 26.605421661433127,
+   "SLOW": 24.757975384144633,
+   "MIX": 25.681698522788878
+  },
+  "2025": {
+   "BASE": 2.94714570622491,
+   "SLOW": -32.20433518101725,
+   "MIX": -14.628594737396169
+  }
+ }
+}

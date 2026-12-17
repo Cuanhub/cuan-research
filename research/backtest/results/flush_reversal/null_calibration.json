@@ -1,0 +1,133 @@
+{
+ "datasets": 20,
+ "fired": 2,
+ "mean_bps": -1.3944827013215964,
+ "se_bps": 11.040040317067634,
+ "expected_bps": -11.64,
+ "centred": true,
+ "passed": true,
+ "bootstrap_B": 2000,
+ "prereg_sha256": "67a44e30f8dd6e979580596d40af2e4cc1cabfe3c900f157a9bcd567559e780e",
+ "runs": [
+  {
+   "dataset": 0,
+   "n": 79,
+   "mean_bps": 85.48473252472492,
+   "verdict": "edge"
+  },
+  {
+   "dataset": 1,
+   "n": 72,
+   "mean_bps": 28.419879040409523,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 2,
+   "n": 75,
+   "mean_bps": 91.53821329268447,
+   "verdict": "edge"
+  },
+  {
+   "dataset": 3,
+   "n": 79,
+   "mean_bps": 0.35900660038041116,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 4,
+   "n": 64,
+   "mean_bps": 9.621448983271538,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 5,
+   "n": 85,
+   "mean_bps": -8.421858549585977,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 6,
+   "n": 73,
+   "mean_bps": 68.997162720913,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 7,
+   "n": 81,
+   "mean_bps": -17.024021709370516,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 8,
+   "n": 80,
+   "mean_bps": -28.188755894898225,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 9,
+   "n": 77,
+   "mean_bps": -49.46154118129104,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 10,
+   "n": 68,
+   "mean_bps": -30.876887665795383,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 11,
+   "n": 80,
+   "mean_bps": -18.60404583408561,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 12,
+   "n": 68,
+   "mean_bps": -63.334484213915864,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 13,
+   "n": 74,
+   "mean_bps": 3.058541908027108,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 14,
+   "n": 73,
+   "mean_bps": -20.716380008543172,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 15,
+   "n": 83,
+   "mean_bps": 26.215583374061247,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 16,
+   "n": 65,
+   "mean_bps": -113.23326062708338,
+   "verdict": "wrong way"
+  },
+  {
+   "dataset": 17,
+   "n": 67,
+   "mean_bps": -34.849496265689126,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 18,
+   "n": 61,
+   "mean_bps": 22.518146451376122,
+   "verdict": "not established"
+  },
+  {
+   "dataset": 19,
+   "n": 86,
+   "mean_bps": 20.608363027978,
+   "verdict": "not established"
+  }
+ ]
+}

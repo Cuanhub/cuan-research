@@ -1,0 +1,8 @@
+# Python 3.13. The versions the suite was last run with.
+numpy==2.4.3
+pandas==3.0.1
+requests==2.32.5
+pytest==9.1.0
+mypy==2.4.0
+# The Kronos study (research/kronos) needs PyTorch and runs in its own
+# environment: see research/kronos/setup.sh and research/kronos/requirements.txt.
