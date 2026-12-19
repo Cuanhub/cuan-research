@@ -26,7 +26,7 @@ copy, and every file it writes records that copy's SHA-256.
   Management Science 2020). Leaderboards select for variance (the review
   above). In our ledger, meme-perp trend is not established (#21-22), the
   listing fade failed its final exam (#34-35), and every intraday rule lost
-  after costs. The vault audit of 2026-11-04 (memory: hl-vault-audits) found
+  after costs. The vault audit of 2026-11-04 found
   that displayed APR misleads, and that the profitable vaults were HYPE or
   market bets and slow grids. Expectation, stated in advance: the copy rules
   are not established. Vault returns follow their market exposure.

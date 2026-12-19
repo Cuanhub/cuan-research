@@ -65,4 +65,4 @@ Spot orders in the bot (core/venue.py loads an empty spot meta today), an
 hourly rebalancer that keeps each short's margin above a floor by selling spot
 with limit orders, exits on a funding regime change or a spot-perp gap beyond
 a bound, and a forward run at small size before any of it matters. Queue item
-15 is measured; the build is the user's call.
+15 is measured; the build is the operator's call.

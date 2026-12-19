@@ -62,4 +62,4 @@ differences through core/venue.py, with core/protect.py's stops replaced by
 the book's own exits (there is no stop; the position is the signal) and
 core/safety.py's drawdown rail kept. Paper first, beside the band strategy,
 then small. Pre-register the forward run's own kill criteria before it
-starts. The build is the user's call.
+starts. The build is the operator's call.

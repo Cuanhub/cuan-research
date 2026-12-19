@@ -1,7 +1,7 @@
 # Cuan research
 
 A pre-registered research program for systematic crypto trading. Since
-October 2026 it has tested 69 hypotheses and found 2 edges, and it records
+October 2026 it has tested 74 hypotheses and found 2 edges, and it records
 every result, including the failures.
 
 This repository is the research side of a private trading system: the
@@ -36,8 +36,8 @@ Studies registered before 2026-12-04, when the locked year was introduced,
 used all the data they had; the ledger notes this.
 
 Within each study, Holm's method corrects for testing several hypotheses at
-once. Across studies, every hypothesis counts in the ledger: at 69 tests,
-about 3.5 false edges are expected from chance alone at the 5% level.
+once. Across studies, every hypothesis counts in the ledger: at 74 tests,
+about 3.7 false edges are expected from chance alone at the 5% level.
 
 ## Results
 
@@ -61,6 +61,12 @@ registered hypothesis with its verdict.
   - [Market Profile's](research/backtest/results/market_profile) value-area
     "80% rule" and initial-balance fades all lost money;
   - [CME weekend-gap fills](research/backtest/results/cme_gap) lost money;
+  - [sweep-and-reclaim](research/backtest/results/sweep_reclaim) at the
+    previous day's or week's high or low, or a 1h swing point, won as often
+    as a random 2:1 bracket and lost money after costs;
+  - [liquidation bands](research/backtest/results/liquidation_bands)
+    estimated from price and volume were not established: sweeps of them
+    won at the random rate, and price did not move toward the heavier side;
   - [Kronos](research/backtest/results/kronos), a time-series foundation
     model, showed no edge as an entry filter;
   - [cross-sectional momentum](research/backtest/results/xs_momentum) was not

@@ -147,8 +147,8 @@ def read_doc(path: Path) -> Any:
 
 # --------------------------------------------------------------------------
 # Streaming JSON: the leaderboard is 39 MB, and parsing it whole peaks near
-# 350 MB on a server with ~500 MB free beside the live trader. This keeps one
-# chunk plus one element in memory.
+# 350 MB, too much for a small machine. This keeps one chunk plus one element
+# in memory.
 
 def iter_array_items(chunks: Iterable[bytes], key: Optional[str] = None,
                      limit: int = MAX_DOWNLOAD_BYTES) -> Iterator[Any]:

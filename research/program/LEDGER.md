@@ -81,16 +81,41 @@ not exist; those studies used all the data they had.
 | 73 | 2026-12-15 | vaults (history) | HV1 deposit in the 5 vaults with the best trailing 180-day return (TVL >= $250k, >= 180 days old), monthly, net of the 10% profit share. Amendment 2 (after the failed calibration, 4 qualifying months): TVL >= $100k, each list's vaults at least its lookback old, sign-flip test | not established 2026-12-15: -7.2%/month net over 10 months (all eligible vaults -3.0%), Holm p 0.45; power was stated in advance (only ~+14-19%/month could pass); no check passed | research/smartmoney/PREREG_top_traders_history.md |
 | 74 | 2026-12-15 | vaults (history) | HV2 the same by trailing 90-day return | not established 2026-12-15: -7.8%/month over 15 months (all -7.6%), Holm p 0.45 | research/smartmoney/PREREG_top_traders_history.md |
 | 75 | 2026-12-15 | vaults (history) | HV3 the same by trailing 30-day return (close to the displayed APR) | not established 2026-12-15: -10.1%/month over 19 months (all -10.5%), Holm p 0.45; rank persistence +0.09 (t 1.3, descriptive) | research/smartmoney/PREREG_top_traders_history.md |
+| 76 | 2026-12-17 | sweep-and-reclaim (liquidity levels) | SR_D after a 1h trade through the previous UTC day's low (high), buy (sell) the first close back within 6 bars; stop beyond the sweep plus max(0.25%, 1.5 ATR), target 2R; every coin; excess R over same-geometry random entries | not established 2026-12-19: -0.006R over same-geometry random entries (Holm p 0.71); won 33.4% against 33.3% for a random 2:1 bracket; -0.044R a trade after costs; n 59,460, 158 coins | results/sweep_reclaim |
+| 77 | 2026-12-17 | sweep-and-reclaim (liquidity levels) | SR_W the same at the previous ISO week's low and high | not established 2026-12-19: -0.035R (Holm p 0.67); -0.064R a trade; n 16,897 | results/sweep_reclaim |
+| 78 | 2026-12-17 | sweep-and-reclaim (liquidity levels) | SR_S the same at intact 1h swing lows and highs (12 bars either side) | not established 2026-12-19: -0.034R (raw p 0.037, Holm p 0.11; leans to continuation, not significant); -0.073R a trade; n 51,131 | results/sweep_reclaim |
+| 79 | 2026-12-19 | liquidation bands (price and volume) | LB1 levels 1%, 2% and 4% from each high-volume hour's close (volume >= 3x the week's median; 100x, 50x, 25x), live until traded through or 30 days; after a sweep of live long-liquidation levels (short mirror), the first close back above the nearest within 6 bars; stop beyond the sweep plus max(0.25%, 1.5 ATR), target 2R; every coin; excess R over same-geometry random entries | not established 2026-12-19: +0.005R over random entries (Holm p 0.64); won 33.4% against 33.3% for a random 2:1 bracket; -0.042R a trade after costs; n 64,993, 158 coins | results/liquidation_bands |
+| 80 | 2026-12-19 | liquidation bands (price and volume) | LB2 the pull: at each UTC day's close, if the live liquidation weight 1-6% above is at least twice that below, buy toward its weighted centre with a stop the same distance below (shorts mirror) | not established 2026-12-19: -0.018R (raw p 0.13, Holm p 0.26); won 48.8% of 1:1 trades against 50%; -0.065R a trade; n 81,882 | results/liquidation_bands |
 
 Not counted (measurements, decide nothing): the predictability scan, the
 carry measurement, the 15m measurement A.
 
-**Running count: 69 hypotheses tested, 2 edges** (a third passed discovery and failed its final
-exam). #63-68 (forward) were withdrawn unread; #69-75 (history) are all not established, so none sat the exam. Expected false edges from chance at alpha 0.05: about 3.5. Both edges are the same family (daily trend).
+**Running count: 74 hypotheses tested, 2 edges** (a third passed discovery and failed its final
+exam). #63-68 (forward) were withdrawn unread; #69-75 (history), #76-78 (sweeps of liquidity levels) and #79-80 (liquidation bands) are all not established, so none sat the exam. Expected false edges from chance at alpha 0.05: about 3.7. Both edges are the same family (daily trend).
 T_all has traded live since 2026-11-13. Its paper forward run
 (research/trend/PREREG_forward.md) was stopped by the operator on 2026-12-16
 at day 34 of 90, without a verdict. So no forward result counts yet, and a
 month of live trading cannot rule out chance.
+
+Note from sweep-and-reclaim at liquidity levels (2026-12-19): on 158 coins,
+2020 to 2025-11, about 200 trades a week for the day levels. After a trade
+through the previous day's or week's high or low, or a 1h swing point, and
+the first close back, a 2:1 trade won 32.4-33.4% of the time: what a random
+2:1 bracket wins (33.3%). The reclaim timing added nothing over random
+entries with the same stop and target, and costs (about 0.02R a trade) made
+every version lose. 64% of reclaims came on the sweep bar's own close (a
+wick). This matches #47-48 at demand bands. Descriptive only: day-level longs
++0.022R over random, shorts -0.034R; week levels lost in 2020-21 and 2024
+and made money in 2022-23.
+
+Note from liquidation bands (2026-12-19): levels 1%, 2% and 4% from each
+high-volume hour (100x, 50x, 25x), on the same 158 coins. A sweep and reclaim
+of a liquidation level won 33.4% of 2:1 trades, the random rate, as the
+liquidity-level sweeps did (#76-78). Trading toward the side holding twice
+the liquidation weight won 48.8% of 1:1 trades: no pull toward the levels,
+if anything slightly the other way (not significant). Both lost about 0.02R
+a trade to costs on top. These are estimated bands; real liquidation data
+and open-interest bands were not available.
 
 Note from H-WIDE (2026-12-05): the ten coins of T_all were named in 2026,
 knowing which coins survived and grew (SOL, AVAX, DOGE, LINK, DOT). The same
